@@ -1,5 +1,18 @@
 # Changelog
 
+## 2026-12-23
+
+### Changed
+
+- Education, work dates and English results now match the current CV
+- New projects: Nut Mix Calculator, Ahlat Nuts store, staff time tracking and nut shop POS
+- Counters show decimals in the selected language's format
+
+### Removed
+
+- PerfectFrameAI and KAVURMA from the project list
+- Old CV files and working notes in `docs/`, and a stray file in `tmp/`
+
 ## 2026-03-24
 
 ### Added

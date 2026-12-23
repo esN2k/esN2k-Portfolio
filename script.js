@@ -5,11 +5,11 @@ const prefersReducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)
 const translations = {
     en: {
         meta: {
-            title: 'Doğukan Balaman — Software Engineer & AI Specialist',
+            title: 'Doğukan Balaman | Computer Engineer',
             description:
-                'Portfolio of Doğukan Balaman — AI-focused Software Engineer, bilingual EN/TR specialist building intelligent systems from Istanbul.',
+                'Doğukan Balaman, computer engineer in Istanbul. AI response evaluation, SQL and reporting, and small tools for shops. Works in English and Turkish.',
             ogDescription:
-                'AI-focused Software Engineer with C2 English mastery. Building RAG systems, cross-platform apps, and data pipelines.',
+                'Computer engineer in Istanbul. AI response evaluation, SQL and reporting, and small tools for shops.',
             ogLocale: 'en_US',
             imageAlt: 'Portrait of Doğukan Balaman',
         },
@@ -34,63 +34,45 @@ const translations = {
         },
         sections: {
             about: 'About Me',
-            skills: 'Skills & Tools',
+            skills: 'Skills',
             experience: 'Experience',
-            projects: 'Featured Projects',
-            education: 'Education & Certifications',
-            contact: 'Get in Touch',
+            projects: 'Projects',
+            education: 'Education and Certificates',
+            contact: 'Contact',
         },
         hero: {
-            badge: 'Available for Work',
+            badge: 'Available for work',
             greeting: "Hi, I'm",
             name: 'Doğukan Balaman',
-            rolePrefix: 'I build',
-            roleSummary:
-                'AI-powered systems, cross-platform apps, RAG pipelines, data dashboards, and bilingual solutions.',
+            rolePrefix: 'I work on',
+            roleSummary: 'AI response evaluation, SQL and reporting, tools for small shops, and English and Turkish text.',
             roles: [
-                'AI-Powered Systems',
-                'Cross-Platform Apps',
-                'RAG Pipelines',
-                'Data Dashboards',
-                'Bilingual Solutions',
-                'Flutter Mobile Apps',
+                'AI response evaluation',
+                'SQL and reporting',
+                'tools for small shops',
+                'English and Turkish text',
             ],
             description:
-                'AI-focused Software Engineer with <strong>C2 English mastery</strong>, crafting intelligent systems from Istanbul for the world.',
-            ctaPrimary: 'Explore My Work',
-            ctaSecondary: 'Get in Touch',
+                'I am a computer engineer in Istanbul. I graduated from Selçuk University in July 2026, and since January 2026 I have been rating the answers AI models give in <strong>English and Turkish</strong>.',
+            ctaPrimary: 'See my projects',
+            ctaSecondary: 'Contact me',
             stats: {
-                projects: {
-                    label: 'Projects Built',
-                    suffix: '+',
-                },
-                experience: {
-                    label: 'Work Experiences',
-                    suffix: '',
-                },
-                score: {
-                    label: 'YÖKDİL Score',
-                    suffix: '/100',
-                },
+                yds: 'YDS English, Nov 2026',
+                yokdil: 'YÖKDİL Science, Mar 2026',
+                efset: 'EF SET English',
             },
         },
         about: {
             imageAlt: 'Portrait of Doğukan Balaman',
             p1:
-                "I'm a <strong>Computer Engineering</strong> senior at Selçuk University with a passion for building systems that think. My journey spans from <strong>AI-powered RAG chatbots</strong> to <strong>cross-platform mobile apps</strong> and <strong>enterprise analytics portals</strong>.",
+                'I studied <strong>Computer Engineering</strong> at Selçuk University and graduated on 9 July 2026. My graduation project was an assistant that answers questions in Turkish and English by first looking them up in university documents.',
             p2:
-                "What sets me apart? I'm <strong>natively bilingual</strong> with verified C2 English mastery (YÖKDİL 85/100, EF SET C2), plus immersive study-abroad experience in the <span class=\"flag\">🇬🇧</span> UK and <span class=\"flag\">🇨🇦</span> Canada.",
+                'Since January 2026 I have worked freelance on AI training platforms. I score model answers to everyday and health questions, compare them side by side and write down the reason for each score.',
             p3:
-                "Currently, I'm building my thesis project, a <strong>multilingual RAG chatbot</strong> using LangChain, FAISS, and Ollama, while coordinating operations across 12 branches in my current role.",
+                'I also worked in dried fruit and nut shops in Istanbul from 2024 to 2026, and most of the tools I build now are for that kind of shop. I design and run my projects myself and use AI coding tools heavily for the code.',
             languages: {
-                turkish: {
-                    name: 'Turkish',
-                    level: 'Native',
-                },
-                english: {
-                    name: 'English',
-                    level: 'C2 Mastery',
-                },
+                turkish: 'Native',
+                english: 'C2 (EF SET)',
             },
             details: {
                 location: 'Location',
@@ -100,143 +82,185 @@ const translations = {
         },
         skills: {
             categories: {
-                brain: 'The Brain — AI & ML',
-                hands: 'The Hands — Dev/Ops',
-                voice: 'The Voice — C2 English',
+                evaluation: 'AI output evaluation',
+                data: 'Data and code',
+                language: 'Languages and office',
+            },
+            tags: {
+                rubric: 'Rubric scoring',
+                comparison: 'Side-by-side comparison',
+                factCheck: 'Fact-checking',
+                feedback: 'Written feedback',
+                prompts: 'Prompt writing',
+                python: 'Python (basic)',
+                fastapi: 'FastAPI (basic)',
+                flutter: 'Flutter (basic)',
+                translation: 'English to Turkish translation',
+                correspondence: 'English correspondence',
+                transcription: 'Turkish transcription',
+                support: 'Windows and IT support',
             },
         },
         experience: {
+            freelance: {
+                role: 'Freelance AI Data and Text Evaluator',
+                company: 'DataAnnotation, Outlier, Appen (Remote)',
+                date: 'Jan 2026 - Present',
+                bullets: [
+                    'I rate English and Turkish model answers to everyday and health questions for accuracy, instruction following, fluency and safety, and write a reason for each rating',
+                    'I compare answers side by side, write prompts and check facts under each project’s guidelines',
+                    'Since November 2026 I have been transcribing Turkish speech for a project on Appen',
+                ],
+            },
+            ahlat: {
+                role: 'Sales Associate, Dried Fruits and Nuts',
+                company: 'Ahlat Kuruyemiş, Istanbul',
+                date: 'Mar 2025 - Jul 2026',
+                bullets: ['I sold in the shop, tracked stock and orders, and kept the daily records'],
+            },
             bi: {
-                role: 'BI & Data Engineering Intern',
+                role: 'Business Intelligence and Data Intern',
                 company: 'Bi-Art (Remote)',
-                date: 'Oct 2025 — Jan 2026',
+                date: 'Sep 2025 - Jan 2026',
                 bullets: [
-                    'Conducted daily SQL and Power BI analysis, supported <strong>Data Warehouse workflows</strong>, and generated weekly metrics reports',
-                    'Developed and presented detailed <strong>technical documentation</strong> and stakeholder-facing analytical deliverables',
+                    'I wrote <strong>SQL (MSSQL)</strong> queries and views and set up a database for reporting work',
+                    'I supported the team on Power BI reports and built a C#/.NET reporting portal prototype as an internship assignment',
                 ],
             },
-            logistics: {
-                role: 'Logistics Coordinator',
-                company: 'Ser Yöresel Dry Foods',
-                date: 'Jul 2024 — Present',
-                bullets: [
-                    'Coordinating inventory, procurement, and warehouse operations across <strong>12 branches</strong>',
-                    'Built internal inventory platform with <strong>55% faster fulfillment</strong> and <strong>60% fewer shortages</strong>',
-                    'Applied data analytics for KPI monitoring, driving a <strong>35% efficiency boost</strong> and <strong>30% cost reduction</strong>',
-                ],
+            ser: {
+                role: 'Store Associate',
+                company: 'Ser Yöresel Kuru Gıda, Istanbul',
+                date: 'Sep 2024 - Feb 2025',
+                bullets: ['Shelf and stock work, customer sales and order tracking'],
             },
-            export: {
-                role: 'Export Operations Representative',
-                company: 'Kardelen Nuts',
-                date: 'Apr 2024 — Jul 2024',
-                bullets: [
-                    'Built the export pipeline from scratch and expanded international B2B relationships',
-                    'Executed outreach campaigns contributing to a <strong>20% total revenue increase</strong>',
-                ],
+            kardelen: {
+                role: 'Import-Export Assistant',
+                company: 'Kardelen Kuruyemiş, Istanbul',
+                date: 'May 2024',
+                bullets: ['I handled export correspondence and English communication with overseas customers'],
             },
-            software: {
-                role: 'Software Developer & Business Development',
-                company: 'Essen Trade',
-                date: 'Jan 2024 — Apr 2024',
-                bullets: [
-                    'Shipped <strong>EssenYemek</strong>, a cross-platform Flutter food delivery app for iOS, Android, and Web',
-                    'Created the corporate website from scratch using JavaScript, HTML, and CSS',
-                    'Delivered bilingual EN/TR technical translation for international client operations',
-                ],
+            essen: {
+                role: 'English Correspondence Assistant',
+                company: 'Essen Trade, Istanbul',
+                date: 'Jan 2024 - Apr 2024',
+                bullets: ['I handled English correspondence with customers and suppliers'],
+            },
+            summer: {
+                role: 'Intern (mandatory summer internship)',
+                company: 'Bi-Art',
+                date: 'Jul 2023 - Sep 2023',
             },
         },
         projects: {
             selcuk: {
                 title: 'Selçuk AI Assistant',
-                badge: 'Thesis Project',
+                badge: 'Graduation project',
                 description:
-                    'End-to-end multilingual RAG pipeline supporting complex EN/TR contextual queries. Flutter UI + FastAPI backend powered by LangChain, FAISS, and Ollama.',
+                    'Answers questions about the university in Turkish and English. It finds the relevant documents first, then writes the answer with a language model that runs locally.',
                 linkLabel: 'Open Selçuk AI Assistant on GitHub',
             },
-            perfectframe: {
-                title: 'PerfectFrameAI',
+            kokteyl: {
+                title: 'Nut Mix Calculator',
+                badge: 'Live',
                 description:
-                    'Scalable AI content enhancement tool with facial restoration using CodeFormer and cloud inference via Replicate API. Streamlit-powered interactive interface.',
-                linkLabel: 'Open PerfectFrameAI on GitHub',
+                    'Works out the price per kilo of a mixed nut blend and suggests amounts for a target price. Prices stay on the device they were typed on. The app is in Turkish.',
+                linkLabel: 'Open Nut Mix Calculator on GitHub',
+                liveLabel: 'Open the Nut Mix Calculator app',
             },
-            essenyemek: {
-                title: 'EssenYemek',
+            magaza: {
+                title: 'Ahlat Nuts Online Store',
+                badge: 'Built, not live yet',
                 description:
-                    'Cross-platform food delivery application for a live business, shipped to iOS, Android, and Web. Built with Flutter/Dart with real-time order tracking.',
-                linkLabel: 'Open EssenYemek on GitHub',
+                    'An online store for a nut shop. Customers order in 250 g, 500 g and 1 kg packs or put together their own mix. Warehouse staff can prepare orders and enter stock but cannot change prices.',
+            },
+            personel: {
+                title: 'Staff Time Tracking',
+                badge: 'Built, not live yet',
+                description:
+                    'Shop staff clock in and out on their phones, and the manager follows the hours on a separate panel. There is a printable sheet for days when the system is down.',
+            },
+            pos: {
+                title: 'Nut Shop POS',
+                badge: 'Prototype',
+                description:
+                    'A point-of-sale setup built on ERPNext and POS Awesome. I added weighed barcode support, receipt and shelf label printing, and setup scripts for Windows.',
+                linkLabel: 'Open Nut Shop POS on GitHub',
             },
             biportal: {
                 title: 'BiartBiPortal',
+                badge: 'Internship assignment',
                 description:
-                    'Enterprise business intelligence portal with role-based access control, operational metrics dashboards, and analytical reporting.',
+                    'A reporting portal prototype with user roles, built during my internship at Bi-Art.',
                 linkLabel: 'Open BiartBiPortal on GitHub',
             },
-            vbds: {
-                title: 'VB_DS',
+            essenyemek: {
+                title: 'EssenYemek',
+                badge: 'Prototype',
                 description:
-                    'End-to-end data transformation pipelines for missing data imputation and exploratory data analysis using Pandas, NumPy, and Jupyter Notebooks.',
-                linkLabel: 'Open VB_DS on GitHub',
+                    'A Flutter app for ordering weekly meal kits. It was my idea during my time at Essen Trade and it was not released.',
+                linkLabel: 'Open EssenYemek on GitHub',
             },
-            kavurma: {
-                title: 'KAVURMA Corporate Website',
+            vbds: {
+                title: 'Superstore Profit Model',
+                badge: 'Data project',
                 description:
-                    'SEO-optimized corporate B2B website for an industrial machinery company, designed to boost export visibility and international client acquisition.',
-                linkLabel: 'Open KAVURMA Corporate Website on GitHub',
+                    'Cleans the Superstore sample sales data and compares two models that predict profit. Random forest did better than linear regression (R² 0.49).',
+                linkLabel: 'Open Superstore Profit Model on GitHub',
             },
         },
         education: {
             degree: {
-                title: 'B.S. Computer Engineering',
-                school: 'Selçuk University — Konya, Turkey',
-                date: 'Expected Graduation: June 2026',
-                description: 'GPA: 3.0/4.0 — Thesis: Selçuk AI Assistant (Multilingual RAG Chatbot)',
+                title: 'B.Sc. Computer Engineering',
+                school: 'Selçuk University, Faculty of Technology, Konya',
+                date: '2020 - 9 July 2026',
+                description: 'GPA 2.97 / 4.00. Graduation project: Selçuk AI Assistant.',
+            },
+            tnc: {
+                title: 'AI Professional Development Program',
+                school: 'TNC Group (Social Office)',
+                date: 'Jul - Aug 2026',
+                description: 'Certificate of completion. For the final project I wrote a brand strategy, a content calendar and a content report with AI tools.',
             },
             canada: {
-                title: 'St. Giles Summer Camp',
-                school: "St. Andrew's College — Ontario, Canada",
+                title: 'Summer English Program (St. Giles)',
+                school: "St. Andrew's College, Ontario, Canada",
                 date: 'Summer 2018',
-                description: 'Certified C2 mastery level language education and bilingual immersion',
             },
             uk: {
-                title: 'St. Giles Summer Camp',
-                school: 'University of Nottingham — Nottingham, UK',
+                title: 'Summer English Program (St. Giles)',
+                school: 'University of Nottingham campus, UK',
                 date: 'Summer 2017',
-                description: 'Certified C1 advanced level language education — GPA: 4.0',
             },
-            certTitle: 'Certifications',
+            certTitle: 'English results',
             certificates: {
-                yokdil: {
-                    name: 'YÖKDİL Academic English',
-                    detail: 'Score 85/100 — C2 Equivalent',
-                },
-                efset: {
-                    name: 'EF SET English Certificate',
-                    detail: 'Proficient Level',
-                },
+                yds: { name: 'YDS', detail: '88.75 / 100, 2026/2' },
+                yokdil: { name: 'YÖKDİL Science', detail: '85 / 100, 2026/1' },
+                efset: { name: 'EF SET English Certificate', detail: 'C2, March 2026' },
+                ismek: { name: 'İSMEK English C1 course', detail: '120 hours, June 2026' },
             },
         },
         contact: {
             lead:
-                "I'm currently looking for <strong>remote opportunities</strong> in software engineering, AI, and bilingual roles. Let's build something great together.",
+                'I am open to work in Istanbul or <strong>remotely</strong>: AI data work, reporting, and jobs that need good English.',
             labels: {
                 email: 'Email',
                 linkedin: 'LinkedIn',
                 github: 'GitHub',
                 phone: 'Phone',
             },
-            cta: 'Say Hello →',
+            cta: 'Send an email',
         },
         footer: {
-            credit: 'Designed &amp; Built by <strong>Doğukan Balaman</strong> — 2026',
+            credit: '© 2026 Doğukan Balaman',
         },
     },
     tr: {
         meta: {
-            title: 'Doğukan Balaman — Yazılım Mühendisi ve Yapay Zeka Uzmanı',
+            title: 'Doğukan Balaman | Bilgisayar Mühendisi',
             description:
-                'Doğukan Balaman portfolyosu — Istanbul merkezli, EN/TR iki dilli, akıllı sistemler geliştiren yapay zeka odaklı yazılım mühendisi.',
+                'Doğukan Balaman, İstanbul’da yaşayan bilgisayar mühendisi. Yapay zekâ yanıt değerlendirme, SQL ve raporlama, dükkânlar için küçük programlar.',
             ogDescription:
-                'C2 düzeyinde İngilizce yetkinliğine sahip, RAG sistemleri, çok platformlu uygulamalar ve veri akışları geliştiren yapay zeka odaklı yazılım mühendisi.',
+                'İstanbul’da yaşayan bilgisayar mühendisi. Yapay zekâ yanıt değerlendirme, SQL ve raporlama, dükkânlar için küçük programlar.',
             ogLocale: 'tr_TR',
             imageAlt: 'Doğukan Balaman portresi',
         },
@@ -245,7 +269,7 @@ const translations = {
         },
         nav: {
             about: 'Hakkımda',
-            skills: 'Yetenekler',
+            skills: 'Beceriler',
             experience: 'Deneyim',
             projects: 'Projeler',
             education: 'Eğitim',
@@ -261,63 +285,45 @@ const translations = {
         },
         sections: {
             about: 'Hakkımda',
-            skills: 'Yetenekler ve Araçlar',
+            skills: 'Beceriler',
             experience: 'Deneyim',
-            projects: 'Öne Çıkan Projeler',
-            education: 'Eğitim ve Sertifikalar',
+            projects: 'Projeler',
+            education: 'Eğitim ve Belgeler',
             contact: 'İletişim',
         },
         hero: {
-            badge: 'Yeni işlere açık',
+            badge: 'Yeni işlere açığım',
             greeting: 'Merhaba, ben',
             name: 'Doğukan Balaman',
-            rolePrefix: 'Şunları geliştiriyorum',
-            roleSummary:
-                'Yapay zeka destekli sistemler, çok platformlu uygulamalar, RAG pipeline’ları, veri panelleri ve iki dilli çözümler.',
+            rolePrefix: 'Uğraştığım işler:',
+            roleSummary: 'Yapay zekâ yanıt değerlendirme, SQL ve raporlama, dükkânlar için programlar, İngilizce ve Türkçe metin.',
             roles: [
-                'Yapay zeka destekli sistemler',
-                'Çok platformlu uygulamalar',
-                'RAG pipeline’ları',
-                'Veri panelleri',
-                'İki dilli çözümler',
-                'Flutter mobil uygulamaları',
+                'yapay zekâ yanıtları',
+                'SQL ve raporlama',
+                'dükkân programları',
+                'İngilizce ve Türkçe metin',
             ],
             description:
-                'İstanbul merkezli, <strong>C2 düzeyinde İngilizce yetkinliğine</strong> sahip yapay zeka odaklı bir yazılım mühendisi olarak akıllı sistemler geliştiriyorum.',
-            ctaPrimary: 'Projelerimi Keşfet',
-            ctaSecondary: 'İletişime Geç',
+                'İstanbul’da yaşayan bir bilgisayar mühendisiyim. Temmuz 2026’da Selçuk Üniversitesi’nden mezun oldum. Ocak 2026’dan beri yapay zekâ modellerinin <strong>İngilizce ve Türkçe</strong> yanıtlarını puanlıyorum.',
+            ctaPrimary: 'Projelerime bak',
+            ctaSecondary: 'Bana yaz',
             stats: {
-                projects: {
-                    label: 'Tamamlanan Proje',
-                    suffix: '+',
-                },
-                experience: {
-                    label: 'İş Deneyimi',
-                    suffix: '',
-                },
-                score: {
-                    label: 'YÖKDİL Puanı',
-                    suffix: '/100',
-                },
+                yds: 'YDS İngilizce, Kasım 2026',
+                yokdil: 'YÖKDİL Fen, Mart 2026',
+                efset: 'EF SET İngilizce',
             },
         },
         about: {
             imageAlt: 'Doğukan Balaman portresi',
             p1:
-                '<strong>Bilgisayar Mühendisliği</strong> son sınıf öğrencisi olarak düşünebilen sistemler kurmaya odaklanıyorum. Yolculuğum <strong>RAG tabanlı sohbet botlarından</strong> <strong>çok platformlu mobil uygulamalara</strong> ve <strong>kurumsal analitik portallara</strong> uzanıyor.',
+                'Selçuk Üniversitesi <strong>Bilgisayar Mühendisliği</strong> bölümünden 9 Temmuz 2026’da mezun oldum. Bitirme projem, Türkçe ve İngilizce soruları önce üniversite belgelerinde arayıp sonra yanıtlayan bir asistandı.',
             p2:
-                'Beni farklı kılan nokta, doğrulanmış C2 İngilizce yetkinliğiyle <strong>iki dilli</strong> çalışabilmem. YÖKDİL 85/100 ve EF SET C2 sonuçlarının yanında <span class="flag">🇬🇧</span> Birleşik Krallık ve <span class="flag">🇨🇦</span> Kanada deneyimlerim var.',
+                'Ocak 2026’dan beri yapay zekâ eğitim platformlarında serbest çalışıyorum. Modellerin gündelik ve sağlık sorularına verdiği yanıtları puanlıyor, yan yana karşılaştırıyor ve her puanın gerekçesini yazıyorum.',
             p3:
-                'Şu anda LangChain, FAISS ve Ollama kullanan <strong>çok dilli bir RAG chatbot</strong> tez projesi geliştirirken, mevcut işimde 12 şubenin operasyonunu koordine ediyorum.',
+                '2024’ten 2026’ya kadar İstanbul’da kuruyemiş dükkânlarında da çalıştım. Şimdi yaptığım programların çoğu böyle dükkânlar için. Projeleri kendim tasarlayıp yürütüyorum, kodlamada yapay zekâ araçlarından çok yararlanıyorum.',
             languages: {
-                turkish: {
-                    name: 'Türkçe',
-                    level: 'Ana dil',
-                },
-                english: {
-                    name: 'İngilizce',
-                    level: 'C2 Seviye',
-                },
+                turkish: 'Ana dil',
+                english: 'C2 (EF SET)',
             },
             details: {
                 location: 'Konum',
@@ -327,134 +333,175 @@ const translations = {
         },
         skills: {
             categories: {
-                brain: 'Beyin — Yapay Zeka',
-                hands: 'Eller — Geliştirme',
-                voice: 'Ses — C2 İngilizce',
+                evaluation: 'Yapay zekâ çıktısı değerlendirme',
+                data: 'Veri ve kod',
+                language: 'Dil ve ofis',
+            },
+            tags: {
+                rubric: 'Ölçüte göre puanlama',
+                comparison: 'Yanıt karşılaştırma',
+                factCheck: 'Bilgi doğrulama',
+                feedback: 'Yazılı geri bildirim',
+                prompts: 'Prompt yazma',
+                python: 'Python (temel)',
+                fastapi: 'FastAPI (temel)',
+                flutter: 'Flutter (temel)',
+                translation: 'İngilizce-Türkçe çeviri',
+                correspondence: 'İngilizce yazışma',
+                transcription: 'Türkçe ses yazıya dökme',
+                support: 'Windows ve BT destek',
             },
         },
         experience: {
+            freelance: {
+                role: 'Serbest Yapay Zekâ Veri ve Metin Değerlendirme',
+                company: 'DataAnnotation, Outlier, Appen (Uzaktan)',
+                date: 'Ocak 2026 - halen',
+                bullets: [
+                    'Modellerin gündelik ve sağlık sorularına verdiği İngilizce ve Türkçe yanıtları doğruluk, talimata uyum, akıcılık ve güvenlik açısından puanlıyor, her puan için gerekçe yazıyorum',
+                    'Proje yönergelerine göre yanıt karşılaştırıyor, prompt yazıyor ve bilgi doğruluyorum',
+                    'Kasım 2026’dan beri Appen’de Türkçe ses kayıtlarını yazıya döküyorum',
+                ],
+            },
+            ahlat: {
+                role: 'Kuruyemiş Satış Elemanı',
+                company: 'Ahlat Kuruyemiş, İstanbul',
+                date: 'Mart 2025 - Temmuz 2026',
+                bullets: ['Mağazada satış yaptım, stok ve siparişleri takip ettim, günlük kayıtları tuttum'],
+            },
             bi: {
-                role: 'BI ve Veri Mühendisliği Stajyeri',
+                role: 'İş Zekâsı (BI) ve Veri Stajyeri',
                 company: 'Bi-Art (Uzaktan)',
-                date: 'Eki 2025 — Oca 2026',
+                date: 'Eylül 2025 - Ocak 2026',
                 bullets: [
-                    'Günlük SQL ve Power BI analizleri yaparak <strong>Veri Ambarı iş akışlarını</strong> destekledim ve haftalık metrik raporları oluşturdum',
-                    'Detaylı <strong>teknik dokümantasyon</strong> ve paydaşlara yönelik analitik çıktılar hazırladım',
+                    '<strong>MSSQL</strong>’de sorgu ve view yazdım, raporlama için veritabanı kurdum',
+                    'Power BI raporlarında ekibe destek oldum, staj ödevi olarak C#/.NET ile bir raporlama portalı prototipi yaptım',
                 ],
             },
-            logistics: {
-                role: 'Lojistik Koordinatörü',
-                company: 'Ser Yöresel Dry Foods',
-                date: 'Tem 2024 — Günümüz',
-                bullets: [
-                    '<strong>12 şube</strong> genelinde stok, satın alma ve depo operasyonlarını koordine ediyorum',
-                    'İç envanter platformu geliştirerek <strong>%55 daha hızlı sevkiyat</strong> ve <strong>%60 daha az stok sorunu</strong> sağladım',
-                    'KPI takibi için veri analitiği uygulayarak <strong>%35 verimlilik artışı</strong> ve <strong>%30 maliyet düşüşü</strong> elde ettim',
-                ],
+            ser: {
+                role: 'Reyon Görevlisi',
+                company: 'Ser Yöresel Kuru Gıda, İstanbul',
+                date: 'Eylül 2024 - Şubat 2025',
+                bullets: ['Reyon ve stok düzeni, müşteriye satış ve sipariş takibi'],
             },
-            export: {
-                role: 'İhracat Operasyon Temsilcisi',
-                company: 'Kardelen Nuts',
-                date: 'Nis 2024 — Tem 2024',
-                bullets: [
-                    'İhracat sürecini sıfırdan kurup uluslararası B2B ilişkileri genişlettim',
-                    'Yürüttüğüm outreach kampanyaları toplam gelirde <strong>%20 artışa</strong> katkı sağladı',
-                ],
+            kardelen: {
+                role: 'İthalat-İhracat Elemanı',
+                company: 'Kardelen Kuruyemiş, İstanbul',
+                date: 'Mayıs 2024',
+                bullets: ['İhracat yazışmalarını ve yurt dışı müşterilerle İngilizce iletişimi yürüttüm'],
             },
-            software: {
-                role: 'Yazılım Geliştirici ve İş Geliştirme',
-                company: 'Essen Trade',
-                date: 'Oca 2024 — Nis 2024',
-                bullets: [
-                    'iOS, Android ve Web için <strong>EssenYemek</strong> adlı çok platformlu Flutter uygulamasını yayına aldım',
-                    'Kurumsal web sitesini JavaScript, HTML ve CSS ile sıfırdan geliştirdim',
-                    'Uluslararası müşteri operasyonlarında EN/TR teknik çeviri desteği sağladım',
-                ],
+            essen: {
+                role: 'İngilizce Yazışma Elemanı',
+                company: 'Essen Trade, İstanbul',
+                date: 'Ocak 2024 - Nisan 2024',
+                bullets: ['Müşteri ve tedarikçilerle İngilizce yazıştım'],
+            },
+            summer: {
+                role: 'Stajyer (zorunlu yaz stajı)',
+                company: 'Bi-Art',
+                date: 'Temmuz 2023 - Eylül 2023',
             },
         },
         projects: {
             selcuk: {
-                title: 'Selçuk AI Assistant',
-                badge: 'Tez Projesi',
+                title: 'Selçuk AI Asistanı',
+                badge: 'Bitirme projesi',
                 description:
-                    'Karmaşık EN/TR bağlamsal sorguları destekleyen uçtan uca çok dilli RAG pipeline’ı. Flutter arayüzü ve LangChain, FAISS, Ollama destekli FastAPI backend içeriyor.',
-                linkLabel: 'Selçuk AI Assistant GitHub deposunu aç',
+                    'Üniversiteyle ilgili soruları Türkçe ve İngilizce yanıtlıyor. Önce ilgili belgeleri buluyor, sonra yerelde çalışan bir dil modeliyle yanıtı yazıyor.',
+                linkLabel: 'Selçuk AI Asistanı GitHub deposunu aç',
             },
-            perfectframe: {
-                title: 'PerfectFrameAI',
+            kokteyl: {
+                title: 'Kokteyl Hesaplama',
+                badge: 'Yayında',
                 description:
-                    'CodeFormer ile yüz iyileştirme yapan ve Replicate API üzerinden bulut çıkarımı kullanan ölçeklenebilir bir AI içerik geliştirme aracı. Arayüzü Streamlit ile geliştirildi.',
-                linkLabel: 'PerfectFrameAI GitHub deposunu aç',
+                    'Karışık kuruyemişin kilo fiyatını hesaplıyor, hedef fiyat yazınca miktar öneriyor. Girilen fiyatlar yalnız o cihazda kalıyor.',
+                linkLabel: 'Kokteyl Hesaplama GitHub deposunu aç',
+                liveLabel: 'Kokteyl Hesaplama uygulamasını aç',
             },
-            essenyemek: {
-                title: 'EssenYemek',
+            magaza: {
+                title: 'Ahlat Nuts İnternet Mağazası',
+                badge: 'Geliştirildi, henüz yayında değil',
                 description:
-                    'Gerçek bir işletme için iOS, Android ve Web üzerinde çalışan çok platformlu yemek sipariş uygulaması. Flutter/Dart ile geliştirildi ve gerçek zamanlı sipariş takibi sunuyor.',
-                linkLabel: 'EssenYemek GitHub deposunu aç',
+                    'Bir kuruyemişçi için internet mağazası. Müşteri 250 g, 500 g ve 1 kg paketlerden ya da kendi karışımından sipariş veriyor. Depo çalışanı sipariş hazırlayıp stok girebiliyor, fiyat değiştiremiyor.',
+            },
+            personel: {
+                title: 'Personel Giriş Çıkış',
+                badge: 'Geliştirildi, henüz yayında değil',
+                description:
+                    'Dükkân çalışanı giriş ve çıkışını telefondan kaydediyor, müdür saatleri ayrı bir panelden takip ediyor. Sistem çalışmazsa diye yazdırılabilir bir çizelgesi var.',
+            },
+            pos: {
+                title: 'Kuruyemiş POS',
+                badge: 'Prototip',
+                description:
+                    'ERPNext ve POS Awesome üzerine kurulu bir satış ekranı. Tartılı barkod desteği, fiş ve raf etiketi baskısı ile Windows kurulum betiklerini ekledim.',
+                linkLabel: 'Kuruyemiş POS GitHub deposunu aç',
             },
             biportal: {
                 title: 'BiartBiPortal',
-                description:
-                    'Rol tabanlı erişim kontrolü, operasyonel metrik panelleri ve analitik raporlama içeren kurumsal iş zekası portalı.',
+                badge: 'Staj ödevi',
+                description: 'Bi-Art’taki stajımda yaptığım, kullanıcı rolleri olan bir raporlama portalı prototipi.',
                 linkLabel: 'BiartBiPortal GitHub deposunu aç',
             },
-            vbds: {
-                title: 'VB_DS',
+            essenyemek: {
+                title: 'EssenYemek',
+                badge: 'Prototip',
                 description:
-                    'Eksik veri tamamlama ve keşifsel veri analizi için Pandas, NumPy ve Jupyter tabanlı uçtan uca veri dönüşüm pipeline’ları.',
-                linkLabel: 'VB_DS GitHub deposunu aç',
+                    'Haftalık yemek paketi siparişi için Flutter uygulaması. Essen Trade’de çalışırken benim fikrimdi, yayına çıkmadı.',
+                linkLabel: 'EssenYemek GitHub deposunu aç',
             },
-            kavurma: {
-                title: 'KAVURMA Kurumsal Website',
+            vbds: {
+                title: 'Superstore Kâr Tahmini',
+                badge: 'Veri projesi',
                 description:
-                    'İhracat görünürlüğünü ve uluslararası müşteri kazanımını artırmak için optimize edilmiş, SEO odaklı kurumsal B2B web sitesi.',
-                linkLabel: 'KAVURMA GitHub deposunu aç',
+                    'Superstore örnek satış verisini temizleyip kârı tahmin eden iki modeli karşılaştırıyor. Random forest, doğrusal regresyondan iyi sonuç verdi (R² 0,49).',
+                linkLabel: 'Superstore Kâr Tahmini GitHub deposunu aç',
             },
         },
         education: {
             degree: {
                 title: 'Bilgisayar Mühendisliği Lisans',
-                school: 'Selçuk Üniversitesi — Konya, Türkiye',
-                date: 'Beklenen Mezuniyet: Haziran 2026',
-                description: 'GNO: 3.0/4.0 — Tez: Selçuk AI Assistant (Çok Dilli RAG Chatbot)',
+                school: 'Selçuk Üniversitesi, Teknoloji Fakültesi, Konya',
+                date: '2020 - 9 Temmuz 2026',
+                description: 'GANO 2,97 / 4,00. Bitirme projesi: Selçuk AI Asistanı.',
+            },
+            tnc: {
+                title: 'Yapay Zekâ Mesleki Gelişim Programı',
+                school: 'TNC Group (Social Office)',
+                date: 'Temmuz - Ağustos 2026',
+                description: 'Katılım sertifikası. Bitirme projesinde yapay zekâ araçlarıyla bir marka için strateji, içerik takvimi ve içerik raporu yazdım.',
             },
             canada: {
-                title: 'St. Giles Yaz Kampı',
-                school: "St. Andrew's College — Ontario, Kanada",
+                title: 'Yaz İngilizce Programı (St. Giles)',
+                school: "St. Andrew's College, Ontario, Kanada",
                 date: 'Yaz 2018',
-                description: 'C2 düzeyi dil eğitimi ve iki dilli immersion sertifikası',
             },
             uk: {
-                title: 'St. Giles Yaz Kampı',
-                school: 'University of Nottingham — Nottingham, Birleşik Krallık',
+                title: 'Yaz İngilizce Programı (St. Giles)',
+                school: 'University of Nottingham kampüsü, İngiltere',
                 date: 'Yaz 2017',
-                description: 'C1 ileri düzey dil eğitimi sertifikası — GPA: 4.0',
             },
-            certTitle: 'Sertifikalar',
+            certTitle: 'İngilizce sonuçları',
             certificates: {
-                yokdil: {
-                    name: 'YÖKDİL Akademik İngilizce',
-                    detail: '85/100 — C2 Düzeyi',
-                },
-                efset: {
-                    name: 'EF SET İngilizce Sertifikası',
-                    detail: 'İleri Seviye',
-                },
+                yds: { name: 'YDS', detail: '88,75 / 100, 2026/2' },
+                yokdil: { name: 'YÖKDİL Fen Bilimleri', detail: '85 / 100, 2026/1' },
+                efset: { name: 'EF SET İngilizce Sertifikası', detail: 'C2, Mart 2026' },
+                ismek: { name: 'İSMEK İngilizce C1 kursu', detail: '120 saat, Haziran 2026' },
             },
         },
         contact: {
             lead:
-                '<strong>Uzaktan çalışma</strong> odaklı yazılım, yapay zeka ve iki dilli rollere açığım. Birlikte güçlü bir şey inşa edelim.',
+                'İstanbul’da ya da <strong>uzaktan</strong> çalışabilirim. Yapay zekâ veri işleri, raporlama ve iyi İngilizce isteyen işlerle ilgileniyorum.',
             labels: {
                 email: 'E-posta',
                 linkedin: 'LinkedIn',
                 github: 'GitHub',
                 phone: 'Telefon',
             },
-            cta: 'Merhaba Deyin →',
+            cta: 'E-posta gönder',
         },
         footer: {
-            credit: '<strong>Doğukan Balaman</strong> tarafından tasarlandı ve geliştirildi — 2026',
+            credit: '© 2026 Doğukan Balaman',
         },
     },
 };
@@ -564,6 +611,7 @@ function applyLanguage(lang, options = { persist: true }) {
     applyMetaTranslations();
     updateLanguageButtons();
     updateNavToggleLabel();
+    refreshFinishedStats();
     restartTypingEffect();
 
     if (options.persist) {
@@ -987,7 +1035,7 @@ function initStatCounters() {
         (entries) => {
             entries.forEach((entry) => {
                 if (!entry.isIntersecting) return;
-                animateCounter(entry.target, Number.parseInt(entry.target.dataset.target, 10));
+                animateCounter(entry.target, Number(entry.target.dataset.target));
                 observer.unobserve(entry.target);
             });
         },
@@ -999,7 +1047,22 @@ function initStatCounters() {
 
 function setStatsToTargets(stats) {
     stats.forEach((stat) => {
-        stat.textContent = stat.dataset.target;
+        stat.textContent = formatStat(stat, Number(stat.dataset.target));
+        stat.dataset.done = 'true';
+    });
+}
+
+function formatStat(element, value) {
+    const decimals = (element.dataset.target.split('.')[1] || '').length;
+    return value.toLocaleString(state.lang, {
+        minimumFractionDigits: decimals,
+        maximumFractionDigits: decimals,
+    });
+}
+
+function refreshFinishedStats() {
+    document.querySelectorAll('.stat-number[data-done]').forEach((stat) => {
+        stat.textContent = formatStat(stat, Number(stat.dataset.target));
     });
 }
 
@@ -1011,10 +1074,12 @@ function animateCounter(element, target) {
         const elapsed = now - start;
         const progress = Math.min(elapsed / duration, 1);
         const eased = 1 - Math.pow(1 - progress, 3);
-        element.textContent = Math.round(eased * target);
+        element.textContent = formatStat(element, eased * target);
 
         if (progress < 1) {
             window.requestAnimationFrame(update);
+        } else {
+            element.dataset.done = 'true';
         }
     };
 
