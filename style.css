@@ -1424,12 +1424,14 @@ strong { color: var(--text-primary); font-weight: 600; }
 }
 
 .education-school {
+    display: block;
     color: var(--accent-1);
     font-weight: 500;
     margin-bottom: 8px;
 }
 
 .education-date {
+    display: block;
     color: var(--text-muted);
     font-size: 0.9rem;
     margin-bottom: 12px;
@@ -1444,6 +1446,7 @@ strong { color: var(--text-primary); font-weight: 600; }
 /* Certifications */
 .certifications {
     grid-column: span 2;
+    padding: 32px;
 }
 
 .cert-title {
@@ -1455,7 +1458,7 @@ strong { color: var(--text-primary); font-weight: 600; }
 
 .certs-grid {
     display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    grid-template-columns: repeat(auto-fit, minmax(min(280px, 100%), 1fr));
     gap: 16px;
 }
 
