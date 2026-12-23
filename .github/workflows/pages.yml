@@ -24,6 +24,9 @@ jobs:
       - name: Checkout
         uses: actions/checkout@v4
 
+      - name: Sayfalar kaynakla aynı mı
+        run: node derle.mjs --kontrol
+
       - name: Setup Pages
         uses: actions/configure-pages@v5
 
