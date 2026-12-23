@@ -1,34 +1,23 @@
-# esN2k.github.io
+# esn2k.engineer
 
-Doğukan Balaman'ın GitHub Pages üzerinde yayınlanan iki dilli statik portfolyo sitesi.
+Doğukan Balaman'ın iki dilli (İngilizce ve Türkçe) portfolyo sitesi. Derleme adımı yok, GitHub Pages dosyaları olduğu gibi yayınlar.
 
-## Yapı
+## Dosyalar
 
-- `index.html`: Sayfa iskeleti ve içerik blokları
-- `style.css`: Tasarım sistemi, layout ve responsive stiller
-- `script.js`: Etkileşimler, dil değiştirme ve içerik çevirileri
-- `assets/profile.jpg`: Optimize edilmiş profil görseli
-- `assets/fonts/*.woff2`: Self-hosted font dosyaları
-- `icons/`: PWA ve paylaşım ikonları
+- `index.html`: bütün metinler. Her metin iki dilde yan yana durur: `<span lang="en">` ve `<span lang="tr">`
+- `style.css`: görünüm. Hangi dilin gösterileceğini `html` etiketindeki `lang` belirler
+- `script.js`: dil düğmeleri ve ilk ekrandaki puan tablosu
+- `assets/`: görseller ve yazı tipleri (Archivo ve Shantell Sans, yalnız kullanılan harfler)
+- `assets/paylasim.png`: bağlantı paylaşılınca görünen resim
 
-## Özellikler
-
-- Build step gerektirmeyen saf HTML, CSS ve JavaScript
-- İngilizce ve Türkçe dil desteği
-- Harici font isteği olmadan çalışan self-hosted tipografi
-- GitHub Pages uyumlu sade deploy yapısı
-- SEO için `robots.txt`, `sitemap.xml` ve `site.webmanifest`
-
-## Lokal Çalıştırma
+## Bilgisayarda açma
 
 ```bash
 python3 -m http.server 4173
 ```
 
-Ardından `http://127.0.0.1:4173` adresini aç.
+Sonra `http://127.0.0.1:4173` adresini aç. Türkçesi `?lang=tr` ile gelir.
 
-## İçerik Güncelleme
+## Metin değiştirme
 
-- Metinler ve çeviriler `script.js` içindeki `translations` objesinde tutulur.
-- Düzen veya görsel güncellemeler için `index.html` ve `style.css` düzenlenir.
-- Repo içinde yalnızca gerçekten kullanılan asset dosyaları tutulur.
+`index.html` içinde ilgili cümleyi bul, iki dildekini birlikte değiştir. Yazı tiplerinde Türkçe ve İngilizce harfler var; başka bir alfabe eklenirse dosyaların yeniden hazırlanması gerekir.
