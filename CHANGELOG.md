@@ -1,5 +1,11 @@
 # Changelog
 
+## 2026-12-23, new design
+
+- Rebuilt the site from scratch. The first screen shows two answers marked in red pen, with scores and reasons, and the top three projects
+- Both languages now live in `index.html`, so the page also reads without JavaScript
+- Removed the loading screen, the moving background and the old fonts
+
 ## 2026-12-23
 
 ### Changed
