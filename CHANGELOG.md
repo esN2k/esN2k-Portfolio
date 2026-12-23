@@ -1,5 +1,13 @@
 # Changelog
 
+## 2026-12-24
+
+- Each of the three main projects has its own page with what it does, who did what, how it works and where it falls short
+- Turkish pages have their own addresses under `/tr/`, and old `?lang=tr` links lead there
+- Pages are generated from `kaynak/` with `node derle.mjs`
+- The Selçuk AI figure now shows a search test (25 of 40). The old count of 15,282 passages also included unreadable PDF content
+- Added the product catalogue and corrected the note on the nut shop POS barcode work
+
 ## 2026-12-23, new design
 
 - Rebuilt the site from scratch. The first screen shows two answers marked in red pen, with scores and reasons, and the top three projects
