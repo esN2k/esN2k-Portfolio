@@ -147,7 +147,6 @@
   </ul>
   <ul class="schools">
     <li><h3><span lang="en">B.Sc. Computer Engineering</span><span lang="tr">Bilgisayar Mühendisliği Lisans</span></h3><p><span lang="en">Selçuk University, Faculty of Technology, Konya. 2020 to 9 July 2026. GPA 2.97 / 4.00.</span><span lang="tr">Selçuk Üniversitesi, Teknoloji Fakültesi, Konya. 2020’den 9 Temmuz 2026’ya. GANO 2,97 / 4,00.</span></p></li>
-    <li><h3><span lang="en">AI Professional Development Program</span><span lang="tr">Yapay Zekâ Mesleki Gelişim Programı</span></h3><p><span lang="en">TNC Group (Social Office), July and August 2026. Certificate of completion. For the final project I wrote a brand strategy, a content calendar and a content report with AI tools.</span><span lang="tr">TNC Group (Social Office), Temmuz ve Ağustos 2026. Katılım sertifikası. Bitirme projesinde yapay zekâ araçlarıyla bir marka için strateji, içerik takvimi ve içerik raporu yazdım.</span></p></li>
     <li><h3><span lang="en">Summer English Programs (St. Giles)</span><span lang="tr">Yaz İngilizce Programları (St. Giles)</span></h3><p><span lang="en">St. Andrew’s College, Ontario, Canada, 2018. University of Nottingham campus, UK, 2017.</span><span lang="tr">St. Andrew’s College, Ontario, Kanada, 2018. University of Nottingham kampüsü, İngiltere, 2017.</span></p></li>
   </ul>
 </section>

@@ -119,7 +119,7 @@ u::after{content:"\2060✓";color:var(--red);font:700 1.1em/1 var(--pen);padding
 .marks{display:grid;grid-template-columns:1.9fr 1.1fr 1.1fr 1.1fr;gap:28px;margin:clamp(28px,4vw,56px) 0}
 .marks b{display:block;font-size:clamp(56px,8.4vw,136px)}
 .marks span{font-weight:600}
-.schools{display:grid;grid-template-columns:repeat(3,1fr);gap:28px clamp(24px,4vw,56px)}
+.schools{display:grid;grid-template-columns:repeat(2,1fr);gap:28px clamp(24px,4vw,56px)}
 .schools li{border-top:3px solid #fff;padding-top:14px}
 .schools h3{font-size:20px;line-height:1.25;margin-bottom:6px}
 
