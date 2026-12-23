@@ -33,8 +33,8 @@ document.querySelectorAll('[data-lang]').forEach((link) => {
     } catch {
       // Depolama kapalıysa dil yalnız bu adreste kalır.
     }
-    history.replaceState(null, '', (lang === 'tr' ? '?lang=tr' : location.pathname) + location.hash);
     setLanguage(lang);
+    history.replaceState(null, '', (lang === 'tr' ? '?lang=tr' : location.pathname) + location.hash);
   });
 });
 
