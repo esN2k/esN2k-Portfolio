@@ -13,7 +13,7 @@
 
   <ul class="best" aria-label="[[Top projects||Öne çıkan projeler]]">
     <li><a href="#selcuk"><b><span lang="en">Selçuk AI Assistant</span><span lang="tr">Selçuk AI Asistanı</span></b><span><span lang="en">Graduation project. Answers from university documents.</span><span lang="tr">Bitirme projesi. Yanıtı üniversite belgelerinden bulur.</span></span></a></li>
-    <li><a href="#kokteyl"><b><span lang="en">Nut Mix Calculator</span><span lang="tr">Kokteyl Hesaplama</span></b><span><span lang="en">Live. Prices a mixed nut blend per kilo.</span><span lang="tr">Yayında. Karışık kuruyemişin kilo fiyatını bulur.</span></span></a></li>
+    <li><a href="#kokteyl"><b><span lang="en">Nut Mix Calculator</span><span lang="tr">Kokteyl Hesaplama</span></b><span><span lang="en">Prices a mixed nut blend per kilo.</span><span lang="tr">Karışık kuruyemişin kilo fiyatını bulur.</span></span></a></li>
     <li><a href="#store"><b><span lang="en">Ahlat Nuts Online Store</span><span lang="tr">Ahlat Nuts İnternet Mağazası</span></b><span><span lang="en">Built, not live yet. Packs and custom mixes.</span><span lang="tr">Geliştirildi, henüz yayında değil.</span></span></a></li>
   </ul>
 
@@ -70,9 +70,9 @@
   <article class="work" id="kokteyl">
     <div>
       <h3><span lang="en">Nut Mix Calculator</span><span lang="tr">Kokteyl Hesaplama</span></h3>
-      <p class="pen"><span lang="en">live, try it</span><span lang="tr">yayında, deneyebilirsin</span></p>
+      <p class="pen"><span lang="en">Android app</span><span lang="tr">Android uygulaması</span></p>
       <p><span lang="en">Works out the price per kilo of a mixed nut blend and suggests amounts for a target price. Prices stay on the device they were typed on. The app is in Turkish.</span><span lang="tr">Karışık kuruyemişin kilo fiyatını hesaplıyor, hedef fiyat yazınca miktar öneriyor. Girilen fiyatlar yalnız o cihazda kalıyor.</span></p>
-      <p class="buttons"><a class="button" href="https://esn2k.github.io/kokteyl-hesap/"><span lang="en">Open the app</span><span lang="tr">Uygulamayı aç</span></a> <a class="button plain" href="{{url:kokteyl}}"><span lang="en">How it works</span><span lang="tr">Nasıl çalışıyor</span></a></p>
+      <p class="buttons"><a class="button" href="{{url:kokteyl}}"><span lang="en">How it works</span><span lang="tr">Nasıl çalışıyor</span></a></p>
     </div>
     <figure class="phone">
       <img src="/assets/kokteyl.webp" width="640" height="898" loading="lazy" alt="[[Kokteyl Hesaplama: five products, their weights and a price per kilo of 688 TL||Kokteyl Hesaplama: beş ürün, ağırlıkları ve 688 TL kilo fiyatı]]">
@@ -100,7 +100,7 @@
     <h3><span lang="en">Also built</span><span lang="tr">Diğerleri</span></h3>
     <ul>
       <li><b><span lang="en">Staff Time Tracking</span><span lang="tr">Personel Giriş Çıkış</span></b><p><span lang="en">Shop staff clock in and out on their phones, and the manager follows the hours on a separate panel. There is a printable sheet for days when the system is down.</span><span lang="tr">Dükkân çalışanı giriş ve çıkışını telefondan kaydediyor, müdür saatleri ayrı bir panelden takip ediyor. Sistem çalışmazsa diye yazdırılabilir bir çizelgesi var.</span></p><span><span lang="en">Built, not live yet</span><span lang="tr">Geliştirildi, henüz yayında değil</span></span></li>
-      <li><b><a href="https://github.com/esN2k/kuruyemis-pos"><span lang="en">Nut Shop POS</span><span lang="tr">Kuruyemiş POS</span></a></b><p><span lang="en">A point-of-sale setup built on ERPNext and POS Awesome. I wrote a parser for weighed barcodes and added receipt and shelf label printing, plus setup scripts for Windows.</span><span lang="tr">ERPNext ve POS Awesome üzerine kurulu bir satış ekranı. Tartılı barkod çözücüsü yazdım, fiş ve raf etiketi baskısı ile Windows kurulum betiklerini ekledim.</span></p><span><span lang="en">Prototype</span><span lang="tr">Prototip</span></span></li>
+      <li><b><span lang="en">Nut Shop POS</span><span lang="tr">Kuruyemiş POS</span></b><p><span lang="en">A point-of-sale setup built on ERPNext and POS Awesome. I wrote a parser for weighed barcodes and added receipt and shelf label printing, plus setup scripts for Windows.</span><span lang="tr">ERPNext ve POS Awesome üzerine kurulu bir satış ekranı. Tartılı barkod çözücüsü yazdım, fiş ve raf etiketi baskısı ile Windows kurulum betiklerini ekledim.</span></p><span><span lang="en">Prototype</span><span lang="tr">Prototip</span></span></li>
       <li><b><a href="https://github.com/esN2k/BiartBiPortal-Temiz">BiartBiPortal</a></b><p><span lang="en">A reporting portal prototype with user roles, built during my internship at Bi-Art.</span><span lang="tr">Bi-Art’taki stajımda yaptığım, kullanıcı rolleri olan bir raporlama portalı prototipi.</span></p><span><span lang="en">Internship assignment</span><span lang="tr">Staj ödevi</span></span></li>
       <li><b><a href="https://github.com/esN2k/EssenYemek">EssenYemek</a></b><p><span lang="en">A Flutter app for ordering weekly meal kits. It was my idea during my time at Essen Trade and it was not released.</span><span lang="tr">Haftalık yemek paketi siparişi için Flutter uygulaması. Essen Trade’de çalışırken benim fikrimdi, yayına çıkmadı.</span></p><span><span lang="en">Prototype</span><span lang="tr">Prototip</span></span></li>
       <li><b><a href="https://github.com/esN2k/VB_DS"><span lang="en">Superstore Profit Model</span><span lang="tr">Superstore Kâr Tahmini</span></a></b><p><span lang="en">Cleans the Superstore sample sales data and compares two models that predict profit. Random forest did better than linear regression (R² 0.49).</span><span lang="tr">Superstore örnek satış verisini temizleyip kârı tahmin eden iki modeli karşılaştırıyor. Random forest, doğrusal regresyondan iyi sonuç verdi (R² 0,49).</span></p><span><span lang="en">Data project</span><span lang="tr">Veri projesi</span></span></li>

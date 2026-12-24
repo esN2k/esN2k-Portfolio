@@ -2,6 +2,7 @@
 
 ## 2026-12-24
 
+- Removed links to the nut mix app and the nut shop POS, both are private now
 - Each of the three main projects has its own page with what it does, who did what, how it works and where it falls short
 - Turkish pages have their own addresses under `/tr/`, and old `?lang=tr` links lead there
 - Pages are generated from `kaynak/` with `node derle.mjs`
