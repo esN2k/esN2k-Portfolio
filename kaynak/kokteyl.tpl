@@ -2,9 +2,8 @@
   {{menu}}
 
   <h1>[[Nut Mix Calculator||Kokteyl Hesaplama]]</h1>
-  <p class="pen">[[Live. The app is in Turkish.||Yayında, deneyebilirsin.]]</p>
+  <p class="pen">[[Android app, in Turkish||Android uygulaması]]</p>
   <p class="lead">[[When a customer orders a nut mix, the products and weights keep changing, and the price per kilo changes with them. The app works it out while the seller types.||Müşteri karışık kuruyemiş isterken ürünler ve miktarlar sürekli değişiyor, kilo fiyatı da onlarla birlikte. Uygulama, satıcı yazarken fiyatı hesaplıyor.]]</p>
-  <div class="buttons"><a class="button" href="https://esn2k.github.io/kokteyl-hesap/">[[Open the app||Uygulamayı aç]]</a> <a class="button plain" href="https://github.com/esN2k/kokteyl-hesap">[[Code on GitHub||GitHub’da kodu]]</a></div>
 </header>
 
 <main id="content">
