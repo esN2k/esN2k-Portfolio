@@ -10,6 +10,9 @@ Doğukan Balaman'ın iki dilli (İngilizce ve Türkçe) portfolyo sitesi. `kayna
 | `/projects/selcuk-ai/` | `/tr/projeler/selcuk-ai/` | `kaynak/selcuk.tpl` |
 | `/projects/nut-mix/` | `/tr/projeler/kokteyl/` | `kaynak/kokteyl.tpl` |
 | `/projects/nut-store/` | `/tr/projeler/magaza/` | `kaynak/store.tpl` |
+| `/projects/nut-shop-till/` | `/tr/projeler/kuruyemis-kasa/` | `kaynak/erp.tpl` |
+| `/projects/takipte/` | `/tr/projeler/takipte/` | `kaynak/takipte.tpl` |
+| `/projects/staff-time/` | `/tr/projeler/personel/` | `kaynak/personel.tpl` |
 
 Eski `?lang=tr` bağlantıları `/tr/` adresine gider.
 

@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Staff Time Tracking: clock in by phone | Doğukan Balaman</title>
+<meta name="description" content="Shop staff scan a wall code with their own phones to clock in. Weekly shift plans, late arrivals and a monthly sheet to sign. Built, not live yet.">
+<meta name="theme-color" content="#ffdf2b">
+<link rel="canonical" href="https://esn2k.engineer/projects/staff-time/">
+<link rel="alternate" hreflang="en" href="https://esn2k.engineer/projects/staff-time/">
+<link rel="alternate" hreflang="tr" href="https://esn2k.engineer/tr/projeler/personel/">
+<link rel="alternate" hreflang="x-default" href="https://esn2k.engineer/projects/staff-time/">
+<link rel="icon" href="/assets/logo.png" type="image/png">
+<link rel="apple-touch-icon" href="/icons/Icon-192.png">
+<link rel="manifest" href="/site.webmanifest">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://esn2k.engineer/projects/staff-time/">
+<meta property="og:site_name" content="Doğukan Balaman">
+<meta property="og:locale" content="en_US">
+<meta property="og:locale:alternate" content="tr_TR">
+<meta property="og:title" content="Staff Time Tracking: clock in by phone | Doğukan Balaman">
+<meta property="og:description" content="Shop staff scan a wall code with their own phones to clock in. Weekly shift plans, late arrivals and a monthly sheet to sign. Built, not live yet.">
+<meta property="og:image" content="https://esn2k.engineer/assets/paylasim-personel-en.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Staff Time Tracking, Doğukan Balaman">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"CreativeWork","name":"Staff Time Tracking","description":"Shop staff scan a wall code with their own phones to clock in. Weekly shift plans, late arrivals and a monthly sheet to sign. Built, not live yet.","url":"https://esn2k.engineer/projects/staff-time/","inLanguage":"en","author":{"@type":"Person","name":"Doğukan Balaman","url":"https://esn2k.engineer/"}}
+</script>
+<link rel="preload" href="/assets/fonts/archivo.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/kalem.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<a class="skip" href="#content">Skip to content</a>
+<header class="hero band project">
+  <div class="bar">
+    <nav aria-label="Main">
+      <a href="/#works">Projects</a>
+      <a href="/#experience">Experience</a>
+      <a href="/#education">Education</a>
+      <a href="/#contact">Contact</a>
+    </nav>
+    <div class="lang" role="group" aria-label="Language / Dil">
+      <a href="/projects/staff-time/" lang="en" hreflang="en" aria-label="EN, English" aria-current="true">EN</a>
+      <a href="/tr/projeler/personel/" lang="tr" hreflang="tr" aria-label="TR, Türkçe">TR</a>
+    </div>
+  </div>
+
+  <h1>Staff Time Tracking</h1>
+  <p class="pen">Built, not live yet (December 2026)</p>
+  <p class="lead">Shop staff scan a code on the wall with their own phones when they arrive, take a break and leave. The manager sees who is in, who is late and who forgot to scan.</p>
+</header>
+
+<main id="content">
+<figure class="band clip pair">
+  <img src="/assets/personel-bugun.webp" width="1600" height="1185" alt="The manager’s day: two people in, one on a break, one 17 minutes late and one request to approve">
+  <img src="/assets/personel-telefon.webp" width="720" height="920" alt="An employee’s phone on a break: clocked in at 07:56, break started at 12:02">
+  <figcaption>The manager’s panel and an employee’s phone. The app is in Turkish, and the names are made up.</figcaption>
+</figure>
+
+<div class="band notes">
+  <section><h2>What it does</h2><p>The manager plans the week and each employee sees their own shifts on the phone. When a published shift changes, the phone shows the old and the new hours. Someone who forgot to scan sends a request, and it counts only after the manager approves it. At the end of the month there is an A4 sheet per person to sign.</p></section>
+  <section><h2>My part</h2><p>I planned it around how a shop works and built it with heavy use of AI coding tools. I left out location tracking, face recognition and pay on purpose. The app records hours, and the accountant does the payroll.</p></section>
+  <section><h2>How it works</h2><p>The server is written in Python with FastAPI and SQLite, and staff open it in the browser without installing anything. The plan warns about weeks over 45 hours and rest between shifts under 11 hours. A record made outside the shop’s network is marked for the manager and stays valid.</p></section>
+  <section><h2>Limits</h2><p>It has been tested in browsers at phone size, not yet by staff on their own phones. The privacy notice is a draft that a lawyer has to read before launch. The code is private.</p></section>
+</div>
+</main>
+
+<nav class="band next" aria-label="Other projects">
+  <h2>Other projects</h2>
+  <ul><li><a href="/projects/selcuk-ai/"><b>Selçuk AI Assistant</b><span>Answers questions from university documents.</span></a></li><li><a href="/projects/nut-mix/"><b>Nut Mix Calculator</b><span>Prices a mixed nut blend per kilo.</span></a></li><li><a href="/projects/nut-store/"><b>Ahlat Nuts Online Store</b><span>Counts stock in grams. Not live yet.</span></a></li><li><a href="/projects/nut-shop-till/"><b>Nut Shop Till and Reports</b><span>Reads scale labels at the till. With a video.</span></a></li><li><a href="/projects/takipte/"><b>Takipte</b><span>A law office writes, the client reads on the phone.</span></a></li></ul>
+</nav>
+
+<footer id="contact" class="band end">
+  <h2>Write to me</h2>
+  <p>I am open to work in Istanbul or remotely.</p>
+  <a class="mail" href="mailto:dodikbalaman@gmail.com">dodikbalaman<wbr>@gmail.com</a>
+  <ul>
+    <li><a href="/">All projects and experience</a></li>
+    <li><a href="https://www.linkedin.com/in/esn2k/">linkedin.com/in/esn2k</a></li>
+    <li><a href="https://github.com/esN2k">github.com/esN2k</a></li>
+  </ul>
+  <small>© 2026 Doğukan Balaman</small>
+</footer>
+</body>
+</html>

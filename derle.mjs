@@ -65,6 +65,48 @@ const SAYFALAR = [
       'Bir kuruyemişçi için Medusa ve Next.js ile yapılan internet mağazası. Paketler ve karışımlar gramla tutulan aynı stoktan düşüyor. Henüz yayında değil.',
     ],
   },
+  {
+    ad: 'erp',
+    yol: { en: '/projects/nut-shop-till/', tr: '/tr/projeler/kuruyemis-kasa/' },
+    kisa: ['Nut Shop Till and Reports', 'Kuruyemişçi Kasası ve Raporları'],
+    ozet: ['Reads scale labels at the till. With a video.', 'Kasada terazi etiketini okur. Videosu var.'],
+    title: [
+      'Nut Shop Till and Reports: an ERPNext add-on | Doğukan Balaman',
+      'Kuruyemişçi Kasası ve Raporları: ERPNext eklentisi | Doğukan Balaman',
+    ],
+    description: [
+      'An ERPNext add-on that reads the weight on scale labels at the till and gives a nut shop owner reports on profit, stock and prices. With a short video.',
+      'Kasada terazi etiketindeki gramajı okuyan, kuruyemişçiye kâr, stok ve fiyat raporları veren ERPNext eklentisi. Kısa videosuyla.',
+    ],
+  },
+  {
+    ad: 'takipte',
+    yol: { en: '/projects/takipte/', tr: '/tr/projeler/takipte/' },
+    kisa: ['Takipte', 'Takipte'],
+    ozet: ['A law office writes, the client reads on the phone.', 'Avukat yazar, müvekkil telefonunda okur.'],
+    title: [
+      'Takipte: case updates for law office clients | Doğukan Balaman',
+      'Takipte: müvekkile sade dava özeti | Doğukan Balaman',
+    ],
+    description: [
+      'A browser sample for small law offices. The office writes a short update after a hearing, a lawyer approves it and the client reads it on the phone.',
+      'Küçük hukuk büroları için tarayıcıda çalışan bir örnek. Büro duruşma özetini yazıyor, avukat onaylıyor, müvekkil telefonundan okuyor.',
+    ],
+  },
+  {
+    ad: 'personel',
+    yol: { en: '/projects/staff-time/', tr: '/tr/projeler/personel/' },
+    kisa: ['Staff Time Tracking', 'Personel Giriş Çıkış'],
+    ozet: ['Staff clock in on their own phones. Not live yet.', 'Çalışan kendi telefonundan okutur. Henüz yayında değil.'],
+    title: [
+      'Staff Time Tracking: clock in by phone | Doğukan Balaman',
+      'Personel Giriş Çıkış: telefonla giriş kaydı | Doğukan Balaman',
+    ],
+    description: [
+      'Shop staff scan a wall code with their own phones to clock in. Weekly shift plans, late arrivals and a monthly sheet to sign. Built, not live yet.',
+      'Dükkân çalışanı duvardaki kodu telefonuyla okutup giriş yapıyor. Haftalık vardiya planı, geç kalanlar ve imzalık aylık çizelge. Henüz yayında değil.',
+    ],
+  },
 ];
 
 const oku = (ad) => readFileSync(new URL(`kaynak/${ad}.tpl`, import.meta.url), 'utf8');

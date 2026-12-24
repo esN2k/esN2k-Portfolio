@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Personel Giriş Çıkış: telefonla giriş kaydı | Doğukan Balaman</title>
+<meta name="description" content="Dükkân çalışanı duvardaki kodu telefonuyla okutup giriş yapıyor. Haftalık vardiya planı, geç kalanlar ve imzalık aylık çizelge. Henüz yayında değil.">
+<meta name="theme-color" content="#ffdf2b">
+<link rel="canonical" href="https://esn2k.engineer/tr/projeler/personel/">
+<link rel="alternate" hreflang="en" href="https://esn2k.engineer/projects/staff-time/">
+<link rel="alternate" hreflang="tr" href="https://esn2k.engineer/tr/projeler/personel/">
+<link rel="alternate" hreflang="x-default" href="https://esn2k.engineer/projects/staff-time/">
+<link rel="icon" href="/assets/logo.png" type="image/png">
+<link rel="apple-touch-icon" href="/icons/Icon-192.png">
+<link rel="manifest" href="/site.webmanifest">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://esn2k.engineer/tr/projeler/personel/">
+<meta property="og:site_name" content="Doğukan Balaman">
+<meta property="og:locale" content="tr_TR">
+<meta property="og:locale:alternate" content="en_US">
+<meta property="og:title" content="Personel Giriş Çıkış: telefonla giriş kaydı | Doğukan Balaman">
+<meta property="og:description" content="Dükkân çalışanı duvardaki kodu telefonuyla okutup giriş yapıyor. Haftalık vardiya planı, geç kalanlar ve imzalık aylık çizelge. Henüz yayında değil.">
+<meta property="og:image" content="https://esn2k.engineer/assets/paylasim-personel-tr.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Personel Giriş Çıkış, Doğukan Balaman">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"CreativeWork","name":"Personel Giriş Çıkış","description":"Dükkân çalışanı duvardaki kodu telefonuyla okutup giriş yapıyor. Haftalık vardiya planı, geç kalanlar ve imzalık aylık çizelge. Henüz yayında değil.","url":"https://esn2k.engineer/tr/projeler/personel/","inLanguage":"tr","author":{"@type":"Person","name":"Doğukan Balaman","url":"https://esn2k.engineer/"}}
+</script>
+<link rel="preload" href="/assets/fonts/archivo.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/kalem.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<a class="skip" href="#content">İçeriğe geç</a>
+<header class="hero band project">
+  <div class="bar">
+    <nav aria-label="Ana menü">
+      <a href="/tr/#works">Projeler</a>
+      <a href="/tr/#experience">Deneyim</a>
+      <a href="/tr/#education">Eğitim</a>
+      <a href="/tr/#contact">İletişim</a>
+    </nav>
+    <div class="lang" role="group" aria-label="Language / Dil">
+      <a href="/projects/staff-time/" lang="en" hreflang="en" aria-label="EN, English">EN</a>
+      <a href="/tr/projeler/personel/" lang="tr" hreflang="tr" aria-label="TR, Türkçe" aria-current="true">TR</a>
+    </div>
+  </div>
+
+  <h1>Personel Giriş Çıkış</h1>
+  <p class="pen">Geliştirildi, henüz yayında değil (Aralık 2026)</p>
+  <p class="lead">Dükkân çalışanı gelişte, molada ve çıkışta duvardaki kodu kendi telefonuyla okutuyor. Müdür kimin içeride olduğunu, kimin geç kaldığını, kimin okutmayı unuttuğunu görüyor.</p>
+</header>
+
+<main id="content">
+<figure class="band clip pair">
+  <img src="/assets/personel-bugun.webp" width="1600" height="1185" alt="Müdürün günü: iki kişi içeride, bir kişi molada, bir kişi 17 dakika geç kalmış, onay bekleyen bir talep var">
+  <img src="/assets/personel-telefon.webp" width="720" height="920" alt="Moladaki çalışanın telefonu: 07.56’da giriş, 12.02’de mola">
+  <figcaption>Müdürün paneli ve bir çalışanın telefonu. Adlar uydurma.</figcaption>
+</figure>
+
+<div class="band notes">
+  <section><h2>Ne yapıyor</h2><p>Müdür haftayı planlıyor, çalışan kendi vardiyasını telefonunda görüyor. Yayınlanan vardiya değişirse telefon eski ve yeni saati gösteriyor. Okutmayı unutan talep gönderiyor, müdür onaylamadan süreye eklenmiyor. Ay sonunda kişi başı imzalık bir A4 çizelge çıkıyor.</p></section>
+  <section><h2>Benim payım</h2><p>Dükkânın işleyişine göre tasarladım, kodlamada yapay zekâ araçlarından çok yararlandım. Konum takibi, yüz tanıma ve ücreti bilerek koymadım. Uygulama saati kaydediyor, bordroyu mali müşavir yapıyor.</p></section>
+  <section><h2>Nasıl çalışıyor</h2><p>Sunucu Python, FastAPI ve SQLite ile yazıldı, çalışan bir şey kurmadan tarayıcıdan açıyor. Plan, 45 saati aşan haftayı ve iki vardiya arasında 11 saatten az dinlenmeyi uyarıyor. Dükkânın ağı dışından yapılan kayıt müdüre işaretli görünüyor, geçerliliğini koruyor.</p></section>
+  <section><h2>Sınırlar</h2><p>Tarayıcıda telefon boyutunda denendi, çalışanlar henüz kendi telefonlarında kullanmadı. Aydınlatma metni taslak, yayından önce bir hukukçunun okuması gerekiyor. Kodu kapalı.</p></section>
+</div>
+</main>
+
+<nav class="band next" aria-label="Diğer projeler">
+  <h2>Diğer projeler</h2>
+  <ul><li><a href="/tr/projeler/selcuk-ai/"><b>Selçuk AI Asistanı</b><span>Yanıtı üniversite belgelerinden bulur.</span></a></li><li><a href="/tr/projeler/kokteyl/"><b>Kokteyl Hesaplama</b><span>Karışık kuruyemişin kilo fiyatını bulur.</span></a></li><li><a href="/tr/projeler/magaza/"><b>Ahlat Nuts İnternet Mağazası</b><span>Stoğu gramla tutar. Henüz yayında değil.</span></a></li><li><a href="/tr/projeler/kuruyemis-kasa/"><b>Kuruyemişçi Kasası ve Raporları</b><span>Kasada terazi etiketini okur. Videosu var.</span></a></li><li><a href="/tr/projeler/takipte/"><b>Takipte</b><span>Avukat yazar, müvekkil telefonunda okur.</span></a></li></ul>
+</nav>
+
+<footer id="contact" class="band end">
+  <h2>Bana yaz</h2>
+  <p>İstanbul’da ya da uzaktan çalışabilirim.</p>
+  <a class="mail" href="mailto:dodikbalaman@gmail.com">dodikbalaman<wbr>@gmail.com</a>
+  <ul>
+    <li><a href="/tr/">Bütün projeler ve deneyim</a></li>
+    <li><a href="https://www.linkedin.com/in/esn2k/">linkedin.com/in/esn2k</a></li>
+    <li><a href="https://github.com/esN2k">github.com/esN2k</a></li>
+  </ul>
+  <small>© 2026 Doğukan Balaman</small>
+</footer>
+</body>
+</html>

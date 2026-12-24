@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kuruyemişçi Kasası ve Raporları: ERPNext eklentisi | Doğukan Balaman</title>
+<meta name="description" content="Kasada terazi etiketindeki gramajı okuyan, kuruyemişçiye kâr, stok ve fiyat raporları veren ERPNext eklentisi. Kısa videosuyla.">
+<meta name="theme-color" content="#ffdf2b">
+<link rel="canonical" href="https://esn2k.engineer/tr/projeler/kuruyemis-kasa/">
+<link rel="alternate" hreflang="en" href="https://esn2k.engineer/projects/nut-shop-till/">
+<link rel="alternate" hreflang="tr" href="https://esn2k.engineer/tr/projeler/kuruyemis-kasa/">
+<link rel="alternate" hreflang="x-default" href="https://esn2k.engineer/projects/nut-shop-till/">
+<link rel="icon" href="/assets/logo.png" type="image/png">
+<link rel="apple-touch-icon" href="/icons/Icon-192.png">
+<link rel="manifest" href="/site.webmanifest">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://esn2k.engineer/tr/projeler/kuruyemis-kasa/">
+<meta property="og:site_name" content="Doğukan Balaman">
+<meta property="og:locale" content="tr_TR">
+<meta property="og:locale:alternate" content="en_US">
+<meta property="og:title" content="Kuruyemişçi Kasası ve Raporları: ERPNext eklentisi | Doğukan Balaman">
+<meta property="og:description" content="Kasada terazi etiketindeki gramajı okuyan, kuruyemişçiye kâr, stok ve fiyat raporları veren ERPNext eklentisi. Kısa videosuyla.">
+<meta property="og:image" content="https://esn2k.engineer/assets/paylasim-erp-tr.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Kuruyemişçi Kasası ve Raporları, Doğukan Balaman">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"CreativeWork","name":"Kuruyemişçi Kasası ve Raporları","description":"Kasada terazi etiketindeki gramajı okuyan, kuruyemişçiye kâr, stok ve fiyat raporları veren ERPNext eklentisi. Kısa videosuyla.","url":"https://esn2k.engineer/tr/projeler/kuruyemis-kasa/","inLanguage":"tr","author":{"@type":"Person","name":"Doğukan Balaman","url":"https://esn2k.engineer/"}}
+</script>
+<link rel="preload" href="/assets/fonts/archivo.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/kalem.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<a class="skip" href="#content">İçeriğe geç</a>
+<header class="hero band project">
+  <div class="bar">
+    <nav aria-label="Ana menü">
+      <a href="/tr/#works">Projeler</a>
+      <a href="/tr/#experience">Deneyim</a>
+      <a href="/tr/#education">Eğitim</a>
+      <a href="/tr/#contact">İletişim</a>
+    </nav>
+    <div class="lang" role="group" aria-label="Language / Dil">
+      <a href="/projects/nut-shop-till/" lang="en" hreflang="en" aria-label="EN, English">EN</a>
+      <a href="/tr/projeler/kuruyemis-kasa/" lang="tr" hreflang="tr" aria-label="TR, Türkçe" aria-current="true">TR</a>
+    </div>
+  </div>
+
+  <h1>Kuruyemişçi Kasası ve Raporları</h1>
+  <p class="pen">Uydurma bir dükkânla çalışıyor, gerçek dükkânda henüz kullanılmadı</p>
+  <p class="lead">Kuruyemiş tartıyla satılır, terazi de gramajı barkodun içine yazar. Açık kaynaklı işletme programı ERPNext’in kasası bu etiketleri okuyamıyor. Bu eklenti etiketi okuyor, patrona da kâr, stok ve fiyat raporları veriyor.</p>
+</header>
+
+<main id="content">
+<figure class="band clip">
+  <video controls preload="none" playsinline width="1280" height="720" poster="/assets/erp-tr.webp" aria-label="Kasa ve raporların videosu, 91 saniye, sessiz"><source src="/assets/erp-tr.mp4" type="video/mp4"></video>
+  <figcaption>91 saniye, sessiz, yazılar görüntünün içinde. Dükkân, kişiler ve rakamlar uydurma.</figcaption>
+</figure>
+
+<div class="band notes">
+  <section><h2>Ne yapıyor</h2><p>Kasiyer paketi okutuyor, gramaj sepete geçiyor. Bozuk etiket ya da bugünkü fiyata uymayan tutar kabul edilmiyor, sebebi ekranda yazıyor. Fiyat değişince patron terazi için fiyat dosyası alıyor, yeni raf etiketini basıyor. Terazi güncellenene kadar kasa uyarıyor. Altı rapor var: günlük kâr, bilanço, tedarikçi fiyatları, çalışma saatleri, stok ve eski kalan fiyatlar.</p></section>
+  <section><h2>Benim payım</h2><p>Eklentiyi ERPNext’in üzerine ben tasarlayıp yazdım, kodlamada yapay zekâ araçlarından çok yararlandım. Türkiye’de satılan kasa programlarına baktım, terazi dosyası ve raf etiketi oradan geldi.</p></section>
+  <section><h2>Nasıl denendi</h2><p>78 otomatik deneme Türkçe ve İngilizce kurulumda çalışıyor. 22’si gerçek ekranları kullanıyor: etiket okutuyor, satış yapıyor, iade alıyor, fiyat değiştiriyor, sonra kaydolan faturaya ve stoğa bakıyor. Rapor rakamları elle yapılan hesapla ve ERPNext’in kendi defteriyle karşılaştırılıyor. Bir deneme bilgisayarı bilerek yavaşlatıyor, çünkü kasa yavaşken ERPNext okutulan barkodu haber vermeden atıyor.</p></section>
+  <section><h2>Sınırlar</h2><p>Gerçek terazi, barkod okuyucu ve etiket yazıcısı henüz bağlanmadı. Raf etiketinde, yönetmeliğin Türkiye’de üretilen mallar için istediği logo henüz yok. Mali fiş basmıyor, e-Fatura göndermiyor. Çalışma saatleri raporu bir tahmin, bordro yerine geçmez. Kodu kapalı.</p></section>
+</div>
+</main>
+
+<nav class="band next" aria-label="Diğer projeler">
+  <h2>Diğer projeler</h2>
+  <ul><li><a href="/tr/projeler/selcuk-ai/"><b>Selçuk AI Asistanı</b><span>Yanıtı üniversite belgelerinden bulur.</span></a></li><li><a href="/tr/projeler/kokteyl/"><b>Kokteyl Hesaplama</b><span>Karışık kuruyemişin kilo fiyatını bulur.</span></a></li><li><a href="/tr/projeler/magaza/"><b>Ahlat Nuts İnternet Mağazası</b><span>Stoğu gramla tutar. Henüz yayında değil.</span></a></li><li><a href="/tr/projeler/takipte/"><b>Takipte</b><span>Avukat yazar, müvekkil telefonunda okur.</span></a></li><li><a href="/tr/projeler/personel/"><b>Personel Giriş Çıkış</b><span>Çalışan kendi telefonundan okutur. Henüz yayında değil.</span></a></li></ul>
+</nav>
+
+<footer id="contact" class="band end">
+  <h2>Bana yaz</h2>
+  <p>İstanbul’da ya da uzaktan çalışabilirim.</p>
+  <a class="mail" href="mailto:dodikbalaman@gmail.com">dodikbalaman<wbr>@gmail.com</a>
+  <ul>
+    <li><a href="/tr/">Bütün projeler ve deneyim</a></li>
+    <li><a href="https://www.linkedin.com/in/esn2k/">linkedin.com/in/esn2k</a></li>
+    <li><a href="https://github.com/esN2k">github.com/esN2k</a></li>
+  </ul>
+  <small>© 2026 Doğukan Balaman</small>
+</footer>
+</body>
+</html>
