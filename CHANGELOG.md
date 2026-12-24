@@ -2,6 +2,7 @@
 
 ## 2026-12-24
 
+- Nut shop till page: customer credit limits and the cashier activity report, with pictures
 - New pages for the nut shop till, Takipte and staff time tracking, with videos and screenshots
 - Removed links to the nut mix app and the nut shop POS, both are private now
 - Each of the three main projects has its own page with what it does, who did what, how it works and where it falls short
