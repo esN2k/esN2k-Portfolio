@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Nut Shop Till and Reports: an ERPNext add-on | Doğukan Balaman</title>
+<meta name="description" content="An ERPNext add-on that reads the weight on scale labels at the till and gives a nut shop owner reports on profit, stock and prices. With a short video.">
+<meta name="theme-color" content="#ffdf2b">
+<link rel="canonical" href="https://esn2k.engineer/projects/nut-shop-till/">
+<link rel="alternate" hreflang="en" href="https://esn2k.engineer/projects/nut-shop-till/">
+<link rel="alternate" hreflang="tr" href="https://esn2k.engineer/tr/projeler/kuruyemis-kasa/">
+<link rel="alternate" hreflang="x-default" href="https://esn2k.engineer/projects/nut-shop-till/">
+<link rel="icon" href="/assets/logo.png" type="image/png">
+<link rel="apple-touch-icon" href="/icons/Icon-192.png">
+<link rel="manifest" href="/site.webmanifest">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://esn2k.engineer/projects/nut-shop-till/">
+<meta property="og:site_name" content="Doğukan Balaman">
+<meta property="og:locale" content="en_US">
+<meta property="og:locale:alternate" content="tr_TR">
+<meta property="og:title" content="Nut Shop Till and Reports: an ERPNext add-on | Doğukan Balaman">
+<meta property="og:description" content="An ERPNext add-on that reads the weight on scale labels at the till and gives a nut shop owner reports on profit, stock and prices. With a short video.">
+<meta property="og:image" content="https://esn2k.engineer/assets/paylasim-erp-en.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Nut Shop Till and Reports, Doğukan Balaman">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"CreativeWork","name":"Nut Shop Till and Reports","description":"An ERPNext add-on that reads the weight on scale labels at the till and gives a nut shop owner reports on profit, stock and prices. With a short video.","url":"https://esn2k.engineer/projects/nut-shop-till/","inLanguage":"en","author":{"@type":"Person","name":"Doğukan Balaman","url":"https://esn2k.engineer/"}}
+</script>
+<link rel="preload" href="/assets/fonts/archivo.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/kalem.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<a class="skip" href="#content">Skip to content</a>
+<header class="hero band project">
+  <div class="bar">
+    <nav aria-label="Main">
+      <a href="/#works">Projects</a>
+      <a href="/#experience">Experience</a>
+      <a href="/#education">Education</a>
+      <a href="/#contact">Contact</a>
+    </nav>
+    <div class="lang" role="group" aria-label="Language / Dil">
+      <a href="/projects/nut-shop-till/" lang="en" hreflang="en" aria-label="EN, English" aria-current="true">EN</a>
+      <a href="/tr/projeler/kuruyemis-kasa/" lang="tr" hreflang="tr" aria-label="TR, Türkçe">TR</a>
+    </div>
+  </div>
+
+  <h1>Nut Shop Till and Reports</h1>
+  <p class="pen">Works with a made-up shop, not used in a real one yet</p>
+  <p class="lead">Nuts are sold by weight, and the scale prints that weight inside the barcode. ERPNext, an open-source business system, cannot read those labels at its till. This add-on reads them and gives the owner reports on profit, stock and prices.</p>
+</header>
+
+<main id="content">
+<figure class="band clip">
+  <video controls preload="none" playsinline width="1280" height="720" poster="/assets/erp-en.webp" aria-label="Video of the till and the reports, 91 seconds, no sound"><source src="/assets/erp-en.mp4" type="video/mp4"></video>
+  <figcaption>91 seconds, no sound, captions in the picture. The shop, its people and its numbers are made up.</figcaption>
+</figure>
+
+<div class="band notes">
+  <section><h2>What it does</h2><p>The cashier scans a package and its weight goes into the cart. A damaged label, or a printed amount that does not fit today’s price, is refused with the reason on the screen. When a price changes, the owner gets a price file for the scale and prints new shelf labels, and the till warns until the scale is updated. Six reports cover daily profit, what the shop owns and owes, supplier prices, working hours, stock and prices left behind.</p></section>
+  <section><h2>My part</h2><p>I planned and built the add-on on top of ERPNext, with heavy use of AI coding tools. I compared it with the till programs sold in Türkiye and took the scale file and the shelf labels from what I saw there.</p></section>
+  <section><h2>How it was tested</h2><p>78 automated checks run in Turkish and in English. 22 of them use the real screens: they scan labels, sell, take back a sale and change a price, then look at the saved invoice and the stock. The report figures are compared with sums worked out by hand and with ERPNext’s own ledger. One check slows the computer down on purpose, because ERPNext drops barcodes without a word when the till is slow.</p></section>
+  <section><h2>Limits</h2><p>No real scale, scanner or label printer has been connected yet. The shelf label still lacks the logo that Turkish rules ask for on goods made in Türkiye. It prints no fiscal receipt and sends no e-invoice. The working hours report is an estimate and cannot replace payroll. The code is private.</p></section>
+</div>
+</main>
+
+<nav class="band next" aria-label="Other projects">
+  <h2>Other projects</h2>
+  <ul><li><a href="/projects/selcuk-ai/"><b>Selçuk AI Assistant</b><span>Answers questions from university documents.</span></a></li><li><a href="/projects/nut-mix/"><b>Nut Mix Calculator</b><span>Prices a mixed nut blend per kilo.</span></a></li><li><a href="/projects/nut-store/"><b>Ahlat Nuts Online Store</b><span>Counts stock in grams. Not live yet.</span></a></li><li><a href="/projects/takipte/"><b>Takipte</b><span>A law office writes, the client reads on the phone.</span></a></li><li><a href="/projects/staff-time/"><b>Staff Time Tracking</b><span>Staff clock in on their own phones. Not live yet.</span></a></li></ul>
+</nav>
+
+<footer id="contact" class="band end">
+  <h2>Write to me</h2>
+  <p>I am open to work in Istanbul or remotely.</p>
+  <a class="mail" href="mailto:dodikbalaman@gmail.com">dodikbalaman<wbr>@gmail.com</a>
+  <ul>
+    <li><a href="/">All projects and experience</a></li>
+    <li><a href="https://www.linkedin.com/in/esn2k/">linkedin.com/in/esn2k</a></li>
+    <li><a href="https://github.com/esN2k">github.com/esN2k</a></li>
+  </ul>
+  <small>© 2026 Doğukan Balaman</small>
+</footer>
+</body>
+</html>
