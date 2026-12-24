@@ -50,20 +50,27 @@
 
   <h1>Nut Shop Till and Reports</h1>
   <p class="pen">Works with a made-up shop, not used in a real one yet</p>
-  <p class="lead">Nuts are sold by weight, and the scale prints that weight inside the barcode. ERPNext, an open-source business system, cannot read those labels at its till. This add-on reads them and gives the owner reports on profit, stock and prices.</p>
+  <p class="lead">Nuts are sold by weight, and the scale prints that weight inside the barcode. ERPNext, an open-source business system, cannot read those labels at its till. This add-on reads them and gives the owner reports on profit, stock, prices and what happens at the till.</p>
 </header>
 
 <main id="content">
 <figure class="band clip">
   <video controls preload="none" playsinline width="1280" height="720" poster="/assets/erp-en.webp" aria-label="Video of the till and the reports, 91 seconds, no sound"><source src="/assets/erp-en.mp4" type="video/mp4"></video>
-  <figcaption>91 seconds, no sound, captions in the picture. The shop, its people and its numbers are made up.</figcaption>
+  <figcaption>91 seconds, no sound, captions in the picture. The shop, its people and its numbers are made up. Credit sales and cashier activity came later, so they are only in the pictures below.</figcaption>
+</figure>
+
+<figure class="band clip pair">
+  <picture><source media="(max-width:760px)" srcset="/assets/erp-kasiyer-dar-en.webp" width="1154" height="800"><img src="/assets/erp-kasiyer-en.webp" width="1500" height="800" loading="lazy" alt="Cashier activity report: removed items, reduced quantities, dropped sales and four times the drawer was opened without a sale"></picture>
+  <img src="/assets/erp-veresiye-en.webp" width="1028" height="660" loading="lazy" alt="The till with a customer who owes 1,468 lira and has 32 lira of credit left">
+  <figcaption>The owner’s report on the cashiers, and a customer at the till. This cart is worth more than the credit they have left, so it cannot be sold on credit.</figcaption>
 </figure>
 
 <div class="band notes">
-  <section><h2>What it does</h2><p>The cashier scans a package and its weight goes into the cart. A damaged label, or a printed amount that does not fit today’s price, is refused with the reason on the screen. When a price changes, the owner gets a price file for the scale and prints new shelf labels, and the till warns until the scale is updated. Six reports cover daily profit, what the shop owns and owes, supplier prices, working hours, stock and prices left behind.</p></section>
+  <section><h2>What it does</h2><p>The cashier scans a package and its weight goes into the cart. A damaged label, or a printed amount that does not fit today’s price, is refused with the reason on the screen. When a price changes, the owner gets a price file for the scale and prints new shelf labels, and the till warns until the scale is updated. Seven reports cover daily profit, what the shop owns and owes, supplier prices, working hours, stock, prices left behind and cashier activity.</p></section>
+  <section><h2>Credit and cashiers</h2><p>When the cashier picks a customer, the till shows what they owe and how much more they can take on credit. A credit sale over the limit is refused, and so is any credit for a customer with no limit. Items removed from the cart, sales dropped before payment and a drawer opened without a sale go into a report for the owner. ERPNext applies its discount and price rules only on the till page, so I made the server check them too.</p></section>
   <section><h2>My part</h2><p>I planned and built the add-on on top of ERPNext, with heavy use of AI coding tools. I compared it with the till programs sold in Türkiye and took the scale file and the shelf labels from what I saw there.</p></section>
-  <section><h2>How it was tested</h2><p>83 automated checks run in Turkish and in English. 22 of them use the real screens: they scan labels, sell, take back a sale and change a price, then look at the saved invoice and the stock. The report figures are compared with sums worked out by hand and with ERPNext’s own ledger. One check slows the computer down on purpose, because ERPNext drops barcodes without a word when the till is slow.</p></section>
-  <section><h2>Limits</h2><p>No real scale, scanner or label printer has been connected yet. The shelf label still lacks the logo that Turkish rules ask for on goods made in Türkiye. It prints no fiscal receipt and sends no e-invoice. The working hours report is an estimate and cannot replace payroll. The code is private.</p></section>
+  <section><h2>How it was tested</h2><p>134 automated checks run in Turkish and in English. 34 of them use the real screens: they scan labels, sell, take back a sale and change a price, then look at the saved invoice and the stock. The report figures are compared with sums worked out by hand and with ERPNext’s own ledger. One check slows the computer down on purpose, because ERPNext drops barcodes without a word when the till is slow.</p></section>
+  <section><h2>Limits</h2><p>No real scale, scanner, printer or cash drawer has been connected yet. The shelf label still lacks the logo that Turkish rules ask for on goods made in Türkiye. It prints no fiscal receipt and sends no e-invoice. The working hours report is an estimate and cannot replace payroll. The code is private.</p></section>
 </div>
 </main>
 

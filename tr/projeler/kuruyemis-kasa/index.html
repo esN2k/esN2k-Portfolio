@@ -50,20 +50,27 @@
 
   <h1>Kuruyemişçi Kasası ve Raporları</h1>
   <p class="pen">Uydurma bir dükkânla çalışıyor, gerçek dükkânda henüz kullanılmadı</p>
-  <p class="lead">Kuruyemiş tartıyla satılır, terazi de gramajı barkodun içine yazar. Açık kaynaklı işletme programı ERPNext’in kasası bu etiketleri okuyamıyor. Bu eklenti etiketi okuyor, patrona da kâr, stok ve fiyat raporları veriyor.</p>
+  <p class="lead">Kuruyemiş tartıyla satılır, terazi de gramajı barkodun içine yazar. Açık kaynaklı işletme programı ERPNext’in kasası bu etiketleri okuyamıyor. Bu eklenti etiketi okuyor, patrona da kâr, stok, fiyat ve kasa hareketi raporları veriyor.</p>
 </header>
 
 <main id="content">
 <figure class="band clip">
   <video controls preload="none" playsinline width="1280" height="720" poster="/assets/erp-tr.webp" aria-label="Kasa ve raporların videosu, 91 saniye, sessiz"><source src="/assets/erp-tr.mp4" type="video/mp4"></video>
-  <figcaption>91 saniye, sessiz, yazılar görüntünün içinde. Dükkân, kişiler ve rakamlar uydurma.</figcaption>
+  <figcaption>91 saniye, sessiz, yazılar görüntünün içinde. Dükkân, kişiler ve rakamlar uydurma. Veresiye ve kasiyer hareketleri sonradan eklendi, onlar yalnız aşağıdaki görüntülerde var.</figcaption>
+</figure>
+
+<figure class="band clip pair">
+  <picture><source media="(max-width:760px)" srcset="/assets/erp-kasiyer-dar-tr.webp" width="1154" height="800"><img src="/assets/erp-kasiyer-tr.webp" width="1500" height="800" loading="lazy" alt="Kasiyer hareketleri raporu: silinen satırlar, azaltılan miktarlar, bırakılan satışlar ve satışsız dört çekmece açılışı"></picture>
+  <img src="/assets/erp-veresiye-tr.webp" width="1028" height="660" loading="lazy" alt="Kasada 1.468 lira borcu, 32 lira veresiye hakkı kalmış bir müşteri">
+  <figcaption>Patronun kasiyer raporu ve kasadaki bir müşteri. Sepetin tutarı kalan veresiye hakkını aşıyor, bu yüzden veresiye satılamaz.</figcaption>
 </figure>
 
 <div class="band notes">
-  <section><h2>Ne yapıyor</h2><p>Kasiyer paketi okutuyor, gramaj sepete geçiyor. Bozuk etiket ya da bugünkü fiyata uymayan tutar kabul edilmiyor, sebebi ekranda yazıyor. Fiyat değişince patron terazi için fiyat dosyası alıyor, yeni raf etiketini basıyor. Terazi güncellenene kadar kasa uyarıyor. Altı rapor var: günlük kâr, bilanço, tedarikçi fiyatları, çalışma saatleri, stok ve eski kalan fiyatlar.</p></section>
+  <section><h2>Ne yapıyor</h2><p>Kasiyer paketi okutuyor, gramaj sepete geçiyor. Bozuk etiket ya da bugünkü fiyata uymayan tutar kabul edilmiyor, sebebi ekranda yazıyor. Fiyat değişince patron terazi için fiyat dosyası alıyor, yeni raf etiketini basıyor. Terazi güncellenene kadar kasa uyarıyor. Yedi rapor var: günlük kâr, bilanço, tedarikçi fiyatları, çalışma saatleri, stok, eski kalan fiyatlar ve kasiyer hareketleri.</p></section>
+  <section><h2>Veresiye ve kasiyer</h2><p>Kasiyer müşteriyi seçince borcu ve kalan veresiye hakkı görünüyor. Kalan hakkı aşan veresiye de, sınırı girilmemiş müşteriye veresiye de kabul edilmiyor. Sepetten silinen ürün, ödemeden bırakılan satış ve satışsız açılan çekmece patronun raporuna düşüyor. ERPNext indirim ve fiyat yasağını yalnız kasa sayfasında uyguluyor, ben sunucuda da kontrol ettirdim.</p></section>
   <section><h2>Benim payım</h2><p>Eklentiyi ERPNext’in üzerine ben tasarlayıp yazdım, kodlamada yapay zekâ araçlarından çok yararlandım. Türkiye’de satılan kasa programlarına baktım, terazi dosyası ve raf etiketi oradan geldi.</p></section>
-  <section><h2>Nasıl denendi</h2><p>83 otomatik deneme Türkçe ve İngilizce kurulumda çalışıyor. 22’si gerçek ekranları kullanıyor: etiket okutuyor, satış yapıyor, iade alıyor, fiyat değiştiriyor, sonra kaydolan faturaya ve stoğa bakıyor. Rapor rakamları elle yapılan hesapla ve ERPNext’in kendi defteriyle karşılaştırılıyor. Bir deneme bilgisayarı bilerek yavaşlatıyor, çünkü kasa yavaşken ERPNext okutulan barkodu haber vermeden atıyor.</p></section>
-  <section><h2>Sınırlar</h2><p>Gerçek terazi, barkod okuyucu ve etiket yazıcısı henüz bağlanmadı. Raf etiketinde, yönetmeliğin Türkiye’de üretilen mallar için istediği logo henüz yok. Mali fiş basmıyor, e-Fatura göndermiyor. Çalışma saatleri raporu bir tahmin, bordro yerine geçmez. Kodu kapalı.</p></section>
+  <section><h2>Nasıl denendi</h2><p>134 otomatik deneme Türkçe ve İngilizce kurulumda çalışıyor. 34’ü gerçek ekranları kullanıyor: etiket okutuyor, satış yapıyor, iade alıyor, fiyat değiştiriyor, sonra kaydolan faturaya ve stoğa bakıyor. Rapor rakamları elle yapılan hesapla ve ERPNext’in kendi defteriyle karşılaştırılıyor. Bir deneme bilgisayarı bilerek yavaşlatıyor, çünkü kasa yavaşken ERPNext okutulan barkodu haber vermeden atıyor.</p></section>
+  <section><h2>Sınırlar</h2><p>Gerçek terazi, barkod okuyucu, yazıcı ve para çekmecesi henüz bağlanmadı. Raf etiketinde, yönetmeliğin Türkiye’de üretilen mallar için istediği logo henüz yok. Mali fiş basmıyor, e-Fatura göndermiyor. Çalışma saatleri raporu bir tahmin, bordro yerine geçmez. Kodu kapalı.</p></section>
 </div>
 </main>
 
