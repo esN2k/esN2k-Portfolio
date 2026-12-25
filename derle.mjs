@@ -6,7 +6,7 @@ import { dirname } from 'node:path';
 
 const KOK = 'https://esn2k.engineer';
 const DILLER = ['en', 'tr'];
-const GUNCELLEME = '2026-12-24';
+const GUNCELLEME = '2026-12-25';
 
 const SAYFALAR = [
   {

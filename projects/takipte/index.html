@@ -56,11 +56,18 @@
 <main id="content">
 <figure class="band clip">
   <video controls preload="none" playsinline width="1280" height="720" poster="/assets/takipte-en.webp" aria-label="Video of the office screen and the client’s phone, 26 seconds, no sound"><source src="/assets/takipte-en.mp4" type="video/mp4"></video>
-  <figcaption>The office on the left, the client’s phone on the right. 26 seconds, no sound. People and cases are made up.</figcaption>
+  <figcaption>The office on the left, the client’s phone on the right. 26 seconds, no sound. People and cases are made up. The opening screen and the invitation came later, so they are only in the pictures below.</figcaption>
+</figure>
+
+<figure class="band clip pair">
+  <picture><source media="(max-width:760px)" srcset="/assets/takipte-acilis-dar-en.webp" width="780" height="1400"><img src="/assets/takipte-acilis-en.webp" width="1500" height="873" loading="lazy" alt="Opening screen that asks whose view to see, the lawyer’s or the client’s, with a link to start with an empty office"></picture>
+  <img src="/assets/takipte-davet-en.webp" width="1200" height="800" loading="lazy" alt="Two phone screens: the lawyer’s message with a link, then a page to choose a six-digit PIN">
+  <figcaption>The opening screen, and how a client would get in. The invitation and the PIN are sample screens: no message is sent and nothing is locked.</figcaption>
 </figure>
 
 <div class="band notes">
   <section><h2>What it does</h2><p>The client sees the next hearing, the documents the office is waiting for, the stage of the case in plain words, and how the advance was spent. A trainee can write the update, but the client sees it only after a lawyer approves it. Hearing dates can be loaded from a CSV file.</p></section>
+  <section><h2>Starting out</h2><p>Visitors choose to look as the lawyer or as the client. They can also start with an empty office, add a first case, write an update and see it on the client’s phone. The invitation text leaves out the client’s name, the case and the court, because someone else may see the phone.</p></section>
   <section><h2>My part</h2><p>I designed and built it on my own, with heavy use of AI coding tools. The interface is in Turkish and English and works on phones.</p></section>
   <section><h2>Who sees what</h2><p>Access is given per person and per case, and case data passes one filter before it reaches a screen. A button draws each employee’s screens twice, once from all the data and once from a copy without what is closed to them. If the two differ, something leaks. To test the button I put ten leaks into the code on purpose, and it caught all ten.</p></section>
   <section><h2>Limits</h2><p>It runs only in the browser, with no server and no accounts. A real product would need the same access rules on a server. It does not connect to UYAP, the Turkish court system, and no lawyer has checked the stage descriptions yet. The code is private.</p></section>
