@@ -56,7 +56,13 @@
 <main id="content">
 <figure class="band clip">
   <video controls preload="none" playsinline width="1280" height="720" poster="/assets/erp-tr.webp" aria-label="Kasa ve raporların videosu, 91 saniye, sessiz"><source src="/assets/erp-tr.mp4" type="video/mp4"></video>
-  <figcaption>91 saniye, sessiz, yazılar görüntünün içinde. Dükkân, kişiler ve rakamlar uydurma. Veresiye ve kasiyer hareketleri sonradan eklendi, onlar yalnız aşağıdaki görüntülerde var.</figcaption>
+  <figcaption>91 saniye, sessiz, yazılar görüntünün içinde. Dükkân, kişiler ve rakamlar uydurma. Dükkânın logosu, veresiye ve kasiyer hareketleri sonradan eklendi, onlar yalnız aşağıdaki görüntülerde var.</figcaption>
+</figure>
+
+<figure class="band clip pair">
+  <picture><source media="(max-width:760px)" srcset="/assets/erp-panel-dar-tr.webp" width="892" height="516"><img src="/assets/erp-panel-tr.webp" width="1366" height="768" loading="lazy" alt="Patronun ilk ekranı: kasayı aç, fiyat değiştir ve gün raporu düğmeleri, altında satış ve borç toplamları"></picture>
+  <img src="/assets/erp-giris-tr.webp" width="960" height="900" loading="lazy" alt="Uydurma dükkânın fındıklı logosu ve adıyla giriş sayfası">
+  <figcaption>Patronun ilk ekranı ve giriş sayfası. Logo ve ad ayarlardan geliyor, başka bir dükkân kendininkini koyabilir.</figcaption>
 </figure>
 
 <figure class="band clip pair">
@@ -68,8 +74,9 @@
 <div class="band notes">
   <section><h2>Ne yapıyor</h2><p>Kasiyer paketi okutuyor, gramaj sepete geçiyor. Bozuk etiket ya da bugünkü fiyata uymayan tutar kabul edilmiyor, sebebi ekranda yazıyor. Fiyat değişince patron terazi için fiyat dosyası alıyor, yeni raf etiketini basıyor. Terazi güncellenene kadar kasa uyarıyor. Yedi rapor var: günlük kâr, bilanço, tedarikçi fiyatları, çalışma saatleri, stok, eski kalan fiyatlar ve kasiyer hareketleri.</p></section>
   <section><h2>Veresiye ve kasiyer</h2><p>Kasiyer müşteriyi seçince borcu ve kalan veresiye hakkı görünüyor. Kalan hakkı aşan veresiye de, sınırı girilmemiş müşteriye veresiye de kabul edilmiyor. Sepetten silinen ürün, ödemeden bırakılan satış ve satışsız açılan çekmece patronun raporuna düşüyor. ERPNext indirim ve fiyat yasağını yalnız kasa sayfasında uyguluyor, ben sunucuda da kontrol ettirdim.</p></section>
+  <section><h2>İlk ekran</h2><p>Patron her gün yaptığı üç işle başlıyor: kasayı aç, fiyat değiştir, gün raporuna bak. Kasiyer doğrudan kasaya geliyor. Yardım sayfası programın içinde ve kullanıcının dilinde, yeni sekmede açıldığı için sepet bozulmuyor. ERPNext’in giriş sayfasında İngilizce kalan yerler vardı, yanlış şifre iletisine kadar çevirdim.</p></section>
   <section><h2>Benim payım</h2><p>Eklentiyi ERPNext’in üzerine ben tasarlayıp yazdım, kodlamada yapay zekâ araçlarından çok yararlandım. Türkiye’de satılan kasa programlarına baktım, terazi dosyası ve raf etiketi oradan geldi.</p></section>
-  <section><h2>Nasıl denendi</h2><p>134 otomatik deneme Türkçe ve İngilizce kurulumda çalışıyor. 34’ü gerçek ekranları kullanıyor: etiket okutuyor, satış yapıyor, iade alıyor, fiyat değiştiriyor, sonra kaydolan faturaya ve stoğa bakıyor. Rapor rakamları elle yapılan hesapla ve ERPNext’in kendi defteriyle karşılaştırılıyor. Bir deneme bilgisayarı bilerek yavaşlatıyor, çünkü kasa yavaşken ERPNext okutulan barkodu haber vermeden atıyor.</p></section>
+  <section><h2>Nasıl denendi</h2><p>140 otomatik deneme Türkçe ve İngilizce kurulumda çalışıyor. 35’i gerçek ekranları kullanıyor: etiket okutuyor, satış yapıyor, iade alıyor, fiyat değiştiriyor, sonra kaydolan faturaya ve stoğa bakıyor. Rapor rakamları elle yapılan hesapla ve ERPNext’in kendi defteriyle karşılaştırılıyor. Bir deneme bilgisayarı bilerek yavaşlatıyor, çünkü kasa yavaşken ERPNext okutulan barkodu haber vermeden atıyor.</p></section>
   <section><h2>Sınırlar</h2><p>Gerçek terazi, barkod okuyucu, yazıcı ve para çekmecesi henüz bağlanmadı. Raf etiketinde, yönetmeliğin Türkiye’de üretilen mallar için istediği logo henüz yok. Mali fiş basmıyor, e-Fatura göndermiyor. Çalışma saatleri raporu bir tahmin, bordro yerine geçmez. Kodu kapalı.</p></section>
 </div>
 </main>

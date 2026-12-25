@@ -1,5 +1,10 @@
 # Changelog
 
+## 2026-12-25
+
+- Nut shop till page: the shop's own logo and name, the owner's first screen and the built-in help
+- Takipte page: the opening screen, the empty office and the sample invitation
+
 ## 2026-12-24
 
 - Nut shop till page: customer credit limits and the cashier activity report, with pictures

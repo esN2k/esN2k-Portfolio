@@ -56,7 +56,13 @@
 <main id="content">
 <figure class="band clip">
   <video controls preload="none" playsinline width="1280" height="720" poster="/assets/erp-en.webp" aria-label="Video of the till and the reports, 91 seconds, no sound"><source src="/assets/erp-en.mp4" type="video/mp4"></video>
-  <figcaption>91 seconds, no sound, captions in the picture. The shop, its people and its numbers are made up. Credit sales and cashier activity came later, so they are only in the pictures below.</figcaption>
+  <figcaption>91 seconds, no sound, captions in the picture. The shop, its people and its numbers are made up. The shop’s own logo, credit sales and cashier activity came later, so they are only in the pictures below.</figcaption>
+</figure>
+
+<figure class="band clip pair">
+  <picture><source media="(max-width:760px)" srcset="/assets/erp-panel-dar-en.webp" width="892" height="516"><img src="/assets/erp-panel-en.webp" width="1366" height="768" loading="lazy" alt="The owner’s first screen: three buttons to open the till, change a price and see the report of the day, with sales and unpaid totals under them"></picture>
+  <img src="/assets/erp-giris-en.webp" width="960" height="900" loading="lazy" alt="Sign-in page with the made-up shop’s hazelnut logo and name">
+  <figcaption>The owner’s first screen and the sign-in page. The logo and the name are settings, so another shop can use its own.</figcaption>
 </figure>
 
 <figure class="band clip pair">
@@ -68,8 +74,9 @@
 <div class="band notes">
   <section><h2>What it does</h2><p>The cashier scans a package and its weight goes into the cart. A damaged label, or a printed amount that does not fit today’s price, is refused with the reason on the screen. When a price changes, the owner gets a price file for the scale and prints new shelf labels, and the till warns until the scale is updated. Seven reports cover daily profit, what the shop owns and owes, supplier prices, working hours, stock, prices left behind and cashier activity.</p></section>
   <section><h2>Credit and cashiers</h2><p>When the cashier picks a customer, the till shows what they owe and how much more they can take on credit. A credit sale over the limit is refused, and so is any credit for a customer with no limit. Items removed from the cart, sales dropped before payment and a drawer opened without a sale go into a report for the owner. ERPNext applies its discount and price rules only on the till page, so I made the server check them too.</p></section>
+  <section><h2>The first screen</h2><p>The owner starts with the three jobs done every day: open the till, change a price, read the report of the day. The cashier goes straight to the till. The help page is inside the program, in the user’s language, and opens in a new tab so the cart stays as it was. ERPNext’s sign-in page was only partly in Turkish, so I translated the rest, down to the wrong password message.</p></section>
   <section><h2>My part</h2><p>I planned and built the add-on on top of ERPNext, with heavy use of AI coding tools. I compared it with the till programs sold in Türkiye and took the scale file and the shelf labels from what I saw there.</p></section>
-  <section><h2>How it was tested</h2><p>134 automated checks run in Turkish and in English. 34 of them use the real screens: they scan labels, sell, take back a sale and change a price, then look at the saved invoice and the stock. The report figures are compared with sums worked out by hand and with ERPNext’s own ledger. One check slows the computer down on purpose, because ERPNext drops barcodes without a word when the till is slow.</p></section>
+  <section><h2>How it was tested</h2><p>140 automated checks run in Turkish and in English. 35 of them use the real screens: they scan labels, sell, take back a sale and change a price, then look at the saved invoice and the stock. The report figures are compared with sums worked out by hand and with ERPNext’s own ledger. One check slows the computer down on purpose, because ERPNext drops barcodes without a word when the till is slow.</p></section>
   <section><h2>Limits</h2><p>No real scale, scanner, printer or cash drawer has been connected yet. The shelf label still lacks the logo that Turkish rules ask for on goods made in Türkiye. It prints no fiscal receipt and sends no e-invoice. The working hours report is an estimate and cannot replace payroll. The code is private.</p></section>
 </div>
 </main>

@@ -56,11 +56,18 @@
 <main id="content">
 <figure class="band clip">
   <video controls preload="none" playsinline width="1280" height="720" poster="/assets/takipte-tr.webp" aria-label="Büro ekranı ve müvekkil telefonunun videosu, 26 saniye, sessiz"><source src="/assets/takipte-tr.mp4" type="video/mp4"></video>
-  <figcaption>Solda büro, sağda müvekkilin telefonu. 26 saniye, sessiz. Kişiler ve dosyalar uydurma.</figcaption>
+  <figcaption>Solda büro, sağda müvekkilin telefonu. 26 saniye, sessiz. Kişiler ve dosyalar uydurma. Açılış ekranı ve davet sonradan eklendi, onlar yalnız aşağıdaki görüntülerde var.</figcaption>
+</figure>
+
+<figure class="band clip pair">
+  <picture><source media="(max-width:760px)" srcset="/assets/takipte-acilis-dar-tr.webp" width="780" height="1400"><img src="/assets/takipte-acilis-tr.webp" width="1500" height="873" loading="lazy" alt="Avukat gözüyle mi müvekkil gözüyle mi bakılacağını soran açılış ekranı, altında boş büroyla başlama bağlantısı"></picture>
+  <img src="/assets/takipte-davet-tr.webp" width="1200" height="800" loading="lazy" alt="İki telefon ekranı: avukatın bağlantılı mesajı, ardından altı haneli PIN belirleme sayfası">
+  <figcaption>Açılış ekranı ve müvekkilin nasıl gireceği. Davet ve PIN yalnız örnek ekran, mesaj gitmiyor, PIN bir şeyi korumuyor.</figcaption>
 </figure>
 
 <div class="band notes">
   <section><h2>Ne yapıyor</h2><p>Müvekkil sıradaki duruşmayı, büronun beklediği belgeleri, davanın aşamasını sade bir dille ve avansın nereye harcandığını görüyor. Özeti stajyer yazabiliyor, müvekkil ancak avukat onaylayınca görüyor. Duruşma günleri CSV dosyasından alınabiliyor.</p></section>
+  <section><h2>Başlangıç</h2><p>Ziyaretçi avukat ya da müvekkil gözüyle bakmayı seçiyor. İsterse boş büroyla başlayıp ilk dosyayı ekliyor, özet yazıyor ve müvekkilin telefonunda görüyor. Davet metninde müvekkilin adı, dava ve mahkeme yok, çünkü telefonu başkası da görebilir.</p></section>
   <section><h2>Benim payım</h2><p>Tek başıma tasarlayıp yaptım, kodlamada yapay zekâ araçlarından çok yararlandım. Arayüz Türkçe ve İngilizce, telefonda da çalışıyor.</p></section>
   <section><h2>Kim neyi görüyor</h2><p>Yetki kişiye ve dosyaya göre veriliyor, dosya bilgisi ekrana gelmeden tek bir süzgeçten geçiyor. Bir düğme her çalışanın ekranlarını iki kez çiziyor: bir kez bütün veriyle, bir kez o kişiye kapalı olanlar silinmiş bir kopyayla. İkisi farklıysa sızıntı var demek. Düğmeyi denemek için koda bilerek on sızıntı koydum, onunu da yakaladı.</p></section>
   <section><h2>Sınırlar</h2><p>Yalnız tarayıcıda çalışıyor, sunucusu ve hesabı yok. Gerçek üründe aynı yetki kuralları sunucuda olmalı. UYAP’a bağlanmıyor, aşama açıklamalarını da henüz bir avukat okumadı. Kodu kapalı.</p></section>
